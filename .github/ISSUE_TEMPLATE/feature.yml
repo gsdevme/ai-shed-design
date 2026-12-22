@@ -1,0 +1,35 @@
+# Issue form: Design change.
+# Every form shares the same three required sections so issues are uniformly
+# actionable: a summary, acceptance criteria and an exit-criteria checklist.
+name: Design change
+description: Change the shed, or add a drawing, 3D model or tool.
+# Applied automatically so the board and release notes can group features.
+labels: ["type:feat"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What should change, and why? Name the parameters or documents affected if known.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: What must be true of the design or repository when this is done. Mark anything only a person can confirm (site measurements, council replies, live prices) with "(human)". Before merging, the agent reads the issue and confirms each of these is met and ticked.
+      placeholder: |
+        - Given ..., when ..., then ...
+    validations:
+      required: true
+  - type: textarea
+    id: exit-criteria
+    attributes:
+      label: Exit criteria
+      description: The checklist that must be ticked before the issue is closed.
+      value: |
+        - [ ] Acceptance criteria met
+        - [ ] `design/parameters.toml` and every affected document agree
+        - [ ] `scripts/check_design.py` passes, extended for any new derived figure
+    validations:
+      required: true

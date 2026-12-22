@@ -46,6 +46,21 @@ class CheckDesignTest(unittest.TestCase):
         self.p["door"]["trimmer_length"] = 1900
         self.assertEqual(self.problems(), ["the door leaf does not fit its opening"])
 
+    def test_rear_wall_layers_must_clear_the_rafters(self):
+        """Sheathing level with the rear plate would hold the rafters up."""
+        self.p["walls"]["rear_osb_top"] = self.p["walls"]["rear_height"]
+        self.assertEqual(self.problems(), ["the rear wall osb hits the rafters"])
+
+    def test_front_wall_layers_must_clear_the_rafters(self):
+        self.p["walls"]["front_layers_top"] = self.p["walls"]["front_height"]
+        self.assertEqual(self.problems(), ["the front wall layers hit the rafters"])
+
+    def test_eaves_blocks_must_leave_a_gap(self):
+        self.p["timber"]["rafter_depth"] = 80
+        self.assertIn(
+            "the eaves blocks leave no ventilation gap under the roof deck", self.problems()
+        )
+
     def test_changed_dimension_makes_documents_stale(self):
         self.p["walls"]["front_height"] = 2250
         claims = check.document_claims(self.p, check.derive(self.p))

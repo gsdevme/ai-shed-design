@@ -25,17 +25,29 @@ rafter_depth = 100
 floor_deck = 18
 roof_deck = 18
 epdm = 2
+wall_osb = 11
+
+# Layers outside the wall sheathing.
+[cladding]
+batten = 19
+board = 25
+trim = 22                # corner trim, outside the boards
 
 # Floor deck to the top of the top plate.
 [walls]
 front_height = 2280
 rear_height = 1980
+front_layers_top = 2270  # front sheathing, battens and cladding
+rear_osb_top = 1955      # these three stop below the rafters, which slope down
+rear_batten_top = 1950   # past the outer face of the rear plate
+rear_cladding_top = 1945
 gable_stud_centres = [98, 400, 800, 1200, 1502]  # from the outer face of the rear wall
 
 [roof]
 front_overhang = 250
 rear_overhang = 150
 gable_overhang = 125
+birdsmouth_tolerance = 5 # extra depth a birdsmouth may be cut, which lowers the rafter
 
 [door]
 leaf_width = 762

@@ -12,11 +12,12 @@ more than 8m away.
 |-------------|--------------|
 | **Frame dimensions** | 3200mm x 1600mm (10'6" x 5'3") |
 | **Overall dimensions over cladding** | ~3310mm x 1710mm |
+| **Overall dimensions over corner trim** | ~3354mm x 1754mm |
 | **Internal dimensions (between studs)** | 3050mm x 1450mm (10'0" x 4'9") |
 | **Minimum internal width** | 1200mm (3'11") - exceeded at 1450mm |
 | **Frame footprint** | 5.12m² (~5.7m² over cladding) |
 | **Roof type** | Mono-pitch (pent), ~11°, falling to the rear |
-| **Rear boundary distance** | 600mm from frame (~545mm from cladding) |
+| **Rear boundary distance** | 600mm from frame (~545mm from cladding, ~523mm from corner trim) |
 | **Side boundary distance** | 8m+ both sides |
 | **Door** | Single, 762mm x 1981mm (2'6" x 6'6"), centred in front wall |
 | **Base frame** | 4x2 / 47x100mm treated C24 |

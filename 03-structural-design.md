@@ -6,8 +6,8 @@
 |-------------|---------|-----------------|-----|
 | 4x2 | 100x50mm | **47x100mm** | Floor joists, rafters, perimeter frame |
 | 3x2 | 75x50mm | **47x75mm** | Wall studs, sole/top plates, door frame |
-| - | 19x38mm | **19x38mm** | Counter battens |
-| 2x2 | 50x50mm | **47x50mm** | Corner trim |
+| - | 19x38mm | **19x38mm** | Counter battens, diagonal bracing |
+| 2x2 | 50x50mm | **47x50mm** | Temporary props |
 
 All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
 
@@ -33,7 +33,8 @@ All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
 - **Long sides**: 2x 3200mm lengths (cut from 3.6m stock, 400mm offcuts)
 - **Short ends**: 2x 1506mm lengths (two per 3.6m length)
   - Width = 1600mm - (2 x 47mm) = 1506mm (short ends sit between long sides)
-- **Corner joints**: Butt joint with 2x M10x100mm coach screws per corner
+- **Corner joints**: Butt joint with 2x M10x100mm coach screws per corner, heads
+  counterbored flush so that the wall sheathing sits flat
   OR 4x 100mm structural screws per corner
 - **Support**: Blocks under both long sides at 800mm centres (see [02-foundations.md](02-foundations.md))
 
@@ -146,7 +147,8 @@ under the rafters at the rear wall and 2280mm at the front.
 | Length at stud centreline | 1890mm | 1949mm | 2028mm | 2106mm | 2166mm |
 
 Cut the tops at ~11.1°. The gable top plate must line up with the underside of the end
-rafter, so check these lengths against the first rafter before cutting them all.
+rafter, so lay the studs out at full size on the deck and check the slope before cutting them
+all.
 
 ### Door Opening (762x1981mm door)
 
@@ -218,23 +220,28 @@ Use **L-corner** construction at each corner:
 - **Fit before the roof goes on**: until then the walls rely on temporary bracing
 - Run sheets down over the **118mm floor frame and deck edge** and nail into both. This ties
   the walls to the floor
-- Fix with 50mm ring-shank nails: 150mm spacing on edges, 300mm in field
+- Fix with 50mm ring-shank nails: 150mm spacing on edges, 300mm in field. Use 50mm exterior
+  screws where the rear sheets meet the floor frame, as there is little room to swing a hammer
 - Leave 2-3mm expansion gap between sheets
 - Also acts as wind/draught barrier before membrane is applied
 
 | Wall | Panels (width) | Height | Joints land on |
 |------|----------------|--------|----------------|
-| Front | 1210 + 1210, plus 780mm strip above door | 2398mm | Panel edges end at the opening |
-| Rear | 1200 + 1200 + 800 | 2098mm | Studs at 1200 and 2400mm |
-| Gable (each) | 400 (rear) + 1200 (front) | Tapered, up to 2398mm | Stud at 400mm |
+| Front | 1210 + 1210, plus 780mm strip above door | 2388mm | Panel edges end at the opening |
+| Rear | 1200 + 1200 + 800 | 2073mm | Studs at 1200 and 2400mm |
+| Gable (each) | 400 (rear) + 1200 (front) | Tapered, up to ~2393mm | Stud at 400mm |
 
 **Sheets needed: 8.** Front 2, rear 3, gables 2, and one for the second 400mm gable strip and
 the strip above the door. The first 400mm strip comes from the third rear sheet.
 
+The rear sheets stop 25mm below the top of the plate. The rafters slope down past the outer
+face of the wall, so sheathing level with the plate would hold them up. The clearance is only ~8mm, so do not cut
+the rear birdsmouths more than 20mm deep.
+
 ### Wall-to-Floor Connection
 
 - Sole plates fixed through the deck into the frame with **100mm screws every 400mm**
-- Each wall held with diagonal props as it is raised
+- Each wall held with props as it is raised
 - Adjacent walls connected at corners and checked for plumb
 - **Temporary bracing stays until all four walls are sheathed**
 
@@ -375,74 +382,61 @@ bears on the full 75mm:
   square-twist nails in every hole, plus one 100mm screw skewed through the opposite side
 - The clips resist wind uplift, so do not leave them out
 
-### Front Eaves Detail
+### Eaves Details (Front and Rear)
+
+The rafters sit on the plates, which leaves ~100mm high openings between them. Close each one
+with a block that stops just short of the roof deck, so air passes but birds and driven rain
+do not.
 
 ```
-    FRONT EAVES DETAIL (cross-section, front of shed)
+    REAR EAVES (section between two rafters, not to scale)
 
-                              ┌─ Roof covering overlaps fascia
-                              │  by 25-50mm to form drip edge
-                              ▼
-                         ╱─ ─ ─ ─ ─ ─
-                       ╱ ══════════════  ← 18mm OSB3 roof deck
-                     ╱ ────────────────  ← 47x100 rafter
-                   ╱
-                 ╱   ┌──────────────────┐
-               ╱     │  22x150mm fascia  │ nailed to rafter end
-             ╱       │                  │ (2x 50mm nails per rafter)
-           ╱         └──────────────────┘
-         ╱             │                │
-                       ◄──── 250mm ────►  front overhang
-                       │
-    ═══════════════════╤════════════════  ← 47x75 top plate
-                       │
-    ┬  ────────────────┤                  ← 11mm OSB wall sheathing
-    │  ················┤                  ← breathable membrane
-    │  ────────────────┤                  ← 19x38 counter batten
-    │  ════════════════┘                  ← shiplap cladding
-    │
-    │   Leave 10-15mm gap between top of cladding
-    │   and underside of roof deck for ventilation.
-    │   Install eaves vent comb strip across full
-    │   3200mm width to keep insects out while
-    │   allowing airflow up into roof space.
-    ▼
+       inside                       outside (boundary)
+
+    ═══════════════ 18mm OSB3 roof deck ═══════════════╗
+              12-21mm gap, meshed  ─►  ░               ║ fascia
+                        ┌──────┐ ░                     ║ + gutter
+                        │ block│ ░ ◄ mesh, then        ║
+                        │47x75 │ │   membrane below    ║
+                        │      │ │   the gap
+                  ┌─────┴──────┤ │
+                  │ top plate  │ │
+                  │   47x75    │█│┃▓  ◄ OSB, batten and cladding
+                  └────────────┤█│┃▓    all stop below the rafters
+                      stud     │█│┃▓
 ```
 
-### Rear Eaves Detail (Boundary)
+- **Blocks**: 16 pieces of 47x75mm, one between each pair of rafters at each eaves. Stand them
+  75mm high on the plate, flush with its **outer** face. 12 are ~353mm long and the 4 in the
+  end bays ~330mm; measure each one
+- **Source**: offcuts of the wall studs (9 rear, 6 gable) and the header length
+- **Fixing**: 2x 100mm screws down through each block into the plate. Fit the rafter clips on
+  the inner face so they do not clash
+- **Mesh**: 100mm strips of stainless or aluminium insect mesh, stapled to the outer face of
+  the blocks and trapped under the roof deck. Fit it before the deck
+- **Membrane**: lap it up from the wall onto the block, stopping below the gap
 
-```
-    REAR EAVES DETAIL (cross-section, boundary/rear side)
+| Height above floor deck, or gap | Size |
+|---------------------------------|------|
+| Top of rear sheathing | 1955mm |
+| Top of rear battens | 1950mm |
+| Top of rear cladding | 1945mm |
+| Top of front sheathing, battens and cladding | 2270mm |
+| Gap above rear blocks | ~12-21mm |
+| Gap above front blocks | ~18-27mm |
 
-                  ─ ─ ─ ─ ─ ─ ╲
-    ══════════════════════════   ╲  ← 18mm OSB3
-    ────────────────────────────  ╲ ← 47x100 rafter
-                                   ╲
-                  ┌─────────────────╲───────────┐
-                  │  22x150mm fascia   ╲          │ nailed to rafter end
-                  │                     ╲        │
-                  └──────────────────────╲───────┘
-                  │               drip edge       │
-                  ◄────────── 150mm ──────────────►  rear overhang
-                  │
-    ══════════════╤═══════════════════════════════  ← 47x75 top plate
-                  │
-    ──────────────┤  ← wall build-up
-    ··············┤    (OSB + membrane +
-    ──────────────┤     battens + cladding)
-    ══════════════┘
+The front layers stop 10mm below the plate, so that a slightly deep birdsmouth cannot bring the
+rafters down on them. The gap at each block is widest at its front (garden) side, because the deck slopes.
 
-    GUTTER mounts to fascia board on this (low) side:
-    ┌──────────────────────────────────────────────────────────┐
-    │  - Half-round 75mm gutter (adequate for ~7m² roof)      │
-    │  - Brackets at 600-900mm centres along fascia            │
-    │  - Fall toward downpipe: 3mm per metre minimum           │
-    │  - Downpipe at one or both gable ends                    │
-    │  - Drain to soakaway, french drain, or water butt        │
-    │  - Roof covering must overhang fascia by 25-50mm         │
-    │    so water drips into gutter, not behind it             │
-    └──────────────────────────────────────────────────────────┘
-```
+**Gables** need no blocks: the sloping plate meets the underside of the end rafter. Stop the
+sheathing ~5mm below the top of that plate, lap the membrane onto the end rafter, and stop the cladding
+and trim ~10mm below the ladder frame.
+
+**Gutter** (rear only):
+- 75mm half-round, on brackets at 600-900mm centres along the fascia
+- Fall at least 3mm per metre toward a downpipe at one or both gable ends
+- Drain to a soakaway, french drain or water butt
+- The roof covering must overhang the fascia by 25-50mm so water drips into the gutter
 
 ### Gable Overhang Detail (Ladder Frame)
 
@@ -464,8 +458,8 @@ at the outer edge. The roof deck spans over this.
     │    blocks,  │         ├  (5 per side)
     ├──outrigger──┤         │
     │    78mm     │         │  Fix with 2x 100mm screws
-    ├──outrigger──┤         │  through each rafter into
-    │    long)    │         │  the outrigger ends
+    ├──outrigger──┤         │  through each rafter, at
+    │    long)    │         │  different heights each side
     ├──outrigger──┤         ┘
     │             │
     ▲
@@ -487,7 +481,8 @@ at the outer edge. The roof deck spans over this.
 
 - **Fascia boards** (front and rear eaves): 22x150mm sawn treated
   - Length: ~3450mm each (3200mm wall + 2x 125mm gable overhangs), cut from 3.6m stock
-  - Fixed to rafter ends: 2x 50mm galv nails per rafter position
+  - Fixed to rafter ends: 2x 80mm exterior screws per rafter position, pre-drilled. Nails
+    grip poorly in end grain
   - Top edge level with the top of the roof deck
   - Rear fascia carries the gutter brackets
 - **Barge boards** (gable ends): 22x150mm sawn treated
@@ -619,11 +614,14 @@ The ventilated cavity behind the cladding is key - moisture that gets past the c
 
 - **Vertical battens** fixed through membrane into studs
 - Positioned at stud locations (400mm centres) - screw through into studs
-- Fix with **70mm exterior screws**: 19mm batten + 11mm OSB leaves ~40mm in the stud
+- Fix with **70mm exterior screws** every 400mm: 19mm batten + 11mm OSB leaves ~40mm in the stud
 - Creates ~19mm ventilated drainage cavity (sufficient for airflow and drainage)
-- **Count**: 27 battens (8 front, 9 rear, 5 per gable), cut from 14 x 4.8m lengths, plus
+- **Count**: 31 battens (8 front, 9 rear, 7 per gable), cut from 16 x 4.8m lengths, plus
   offcuts above the door
-- Open at top and bottom to allow air flow; fit insect mesh at the bottom
+- Each gable has 5 battens on its own studs and one at each corner, fixed into the end stud of
+  the front or rear wall. The corner battens carry the board ends and the trim. Pre-drill their
+  screws ~15mm in from the outer face of the frame, clear of both the stud and batten edges
+- Open at top and bottom to allow air flow; fit insect mesh at both
 
 ### Cladding: 25x150mm Treated Shiplap
 
@@ -634,34 +632,40 @@ The ventilated cavity behind the cladding is key - moisture that gets past the c
 
 ### Extent
 
-Cladding runs from the **bottom of the floor frame** (150mm above ground) to the roof. Do not
-take it lower: that would block underfloor airflow and put the boards in the splash zone.
+Cladding runs from the **bottom of the floor frame** (150mm above ground) to just below the
+rafters. Do not take it lower: that would block underfloor airflow and put the boards in the
+splash zone. Do not notch it around the rafters: see [Eaves Details](#eaves-details-front-and-rear).
 
 ### Wall Areas
 
 | Wall | Width over cladding | Height | Net Area |
 |------|---------------------|--------|----------|
-| Front | 3310mm | 2398mm | 6.38m² (less 1.55m² door) |
-| Rear | 3310mm | 2098mm | 6.94m² |
-| Gables (two) | 1710mm | 2248mm avg | 7.69m² |
-| **Total** | | | **~21.0m²** |
+| Front | 3310mm | 2388mm | 6.35m² (less 1.55m² door) |
+| Rear | 3310mm | 2063mm | 6.83m² |
+| Gables (two) | 1660mm | 2248mm avg | 7.46m² |
+| **Total** | | | **~20.6m²** |
 
 ### Board Quantities (25x150mm / 144mm coverage)
 
-- With 10% waste: ~23.1m² ÷ 0.144m = **~161 linear metres** @ £3.26/m
+- With 10% waste: ~22.7m² ÷ 0.144m = **~158 linear metres** @ £3.26/m
 - Sold per metre in random lengths, or fixed-length boards in 2.4m or 3.6m
 
 ### Cladding Fixing
 
-- **50mm stainless steel ring-shank nails** or 50mm stainless screws
+- **65mm stainless steel ring-shank nails**, which pass through the board, batten and OSB
 - 1 fixing per counter batten per board (every 400mm along each board)
 - **Use stainless steel** - galvanised will eventually rust and stain the timber
 
 ### Corner Trim
 
-- 47x50mm treated timber at each external corner
-- Covers butt-joint ends of cladding boards
-- Fixed with 50mm stainless nails through into corner studs
+- Front and rear boards run the full 3310mm. Gable boards are **1660mm long** and butt against
+  the back of them
+- Each corner is covered by an L of two 22mm boards: a 75mm piece on the gable face and a
+  ~72mm piece on the front or rear face, lapping the edge of the first
+- Rip both from one 2.4m length of 22x150mm per corner; treat the ripped edges
+- Fix with 65mm stainless ring-shank nails every 400mm. The gable piece goes through the board
+  into the corner batten; the front or rear piece goes into the edge of the gable piece
+- Trim projects 22mm beyond the cladding, leaving ~523mm to the boundary at the rear corners
 
 ---
 
@@ -693,11 +697,15 @@ take it lower: that would block underfloor airflow and put the boards in the spl
 - Permeable fabric and gravel below, with no polythene sheet to hold water
 
 ### Eaves Ventilation
-- **Eaves vent comb** along front eaves (full 3200mm length)
+- A meshed gap above the blocks between the rafters, at both eaves
+  (see [Eaves Details](#eaves-details-front-and-rear))
 - Allows hot/humid air to escape from under roof
 
 ### Wall Ventilation
-- 2-3x louvered wall vents (150x100mm) near floor on opposite wall from eaves vent
+- 2-3x louvred wall vents (150x100mm) low in the rear wall, centred ~275mm above the deck and
+  midway between studs
+- Framed with 47x75mm noggins above and below, and flashed to the membrane, **before** the
+  cladding goes on
 - Creates stack-effect airflow: cool air in low, warm air out high
 - Cost: ~£5-10 each
 

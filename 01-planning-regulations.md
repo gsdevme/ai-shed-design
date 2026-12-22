@@ -77,7 +77,7 @@ outbuildings. You can build right up to the boundary line, subject to:
 - Accurate boundary verification
 
 Our design is **600mm from the rear boundary** measured to the frame. Cladding reduces the
-gap to ~545mm, and the roof overhang and gutter to roughly 350mm.
+gap to ~545mm (~523mm at the corner trim), and the roof overhang and gutter to roughly 350mm.
 
 ---
 

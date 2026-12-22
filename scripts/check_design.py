@@ -51,6 +51,15 @@ def derive(p):
 
     zone_edge = p["limits"]["boundary_zone"] - p["site"]["rear_boundary"]
     front_tip = frame["width"] + roof["front_overhang"]
+    osb = p["sheet"]["wall_osb"]
+    batten = osb + p["cladding"]["batten"]
+    board = batten + p["cladding"]["board"]
+    skirt = timber["floor_depth"] + p["sheet"]["floor_deck"]
+
+    def eaves_gap(x, wall):
+        block_top = walls[wall] + timber["wall_depth"]
+        return underside(x) + timber["rafter_depth"] / cos - block_top
+
     header = 2 * plate
     return {
         "run": run,
@@ -71,6 +80,25 @@ def derive(p):
         "gable_studs": [
             underside(x) - plate - plate / cos for x in walls["gable_stud_centres"]
         ],
+        "rear_osb": walls["rear_osb_top"] + skirt,
+        "rear_cladding": walls["rear_cladding_top"] + skirt,
+        "rear_cladding_area": (frame["length"] + 2 * board) * (walls["rear_cladding_top"] + skirt) / 1e6,
+        "trimmed_length": frame["length"] + 2 * (board + p["cladding"]["trim"]),
+        "trimmed_width": frame["width"] + 2 * (board + p["cladding"]["trim"]),
+        "eaves_block": frame["spacing"] - plate,
+        "end_block": frame["spacing"] - 1.5 * plate,
+        "trim_to_boundary": p["site"]["rear_boundary"] - board - p["cladding"]["trim"],
+        "head_overhang": walls["rear_height"] - run,
+        "rear_osb_room": underside(-osb) - walls["rear_osb_top"],
+        "rear_batten_room": underside(-batten) - walls["rear_batten_top"],
+        "rear_cladding_room": underside(-board) - walls["rear_cladding_top"],
+        "front_osb": walls["front_layers_top"] + skirt,
+        "front_room": walls["front_height"] - walls["front_layers_top"],
+        "gable_board": frame["width"] + 2 * batten,
+        "rear_gap": eaves_gap(0, "rear_height"),
+        "rear_gap_inner": eaves_gap(plate, "rear_height"),
+        "front_gap": eaves_gap(frame["width"] - plate, "front_height"),
+        "front_gap_outer": eaves_gap(frame["width"], "front_height"),
         "king_gap": p["door"]["opening_width"] + 2 * plate,
         "opening_height": plate + p["door"]["trimmer_length"],
         "cripple": walls["front_height"] - 2 * plate - header - p["door"]["trimmer_length"],
@@ -93,6 +121,15 @@ def check_limits(p, d):
         problems.append("the door leaf does not fit its opening")
     if d["cripple"] < 0:
         problems.append("the door header does not fit under the front top plate")
+    problems += [
+        f"the rear wall {layer} hits the rafters"
+        for layer in ("osb", "batten", "cladding")
+        if d[f"rear_{layer}_room"] <= p["roof"]["birdsmouth_tolerance"]
+    ]
+    if d["front_room"] <= p["roof"]["birdsmouth_tolerance"]:
+        problems.append("the front wall layers hit the rafters")
+    if min(d["rear_gap"], d["front_gap"]) <= p["roof"]["birdsmouth_tolerance"]:
+        problems.append("the eaves blocks leave no ventilation gap under the roof deck")
     return problems
 
 
@@ -110,6 +147,8 @@ def document_claims(p, d):
     return {
         "00-overview.md": [
             f"{frame['length']}mm x {frame['width']}mm",
+            f"~{n['trimmed_length']}mm x {n['trimmed_width']}mm",
+            f"~{n['trim_to_boundary']}mm from corner trim",
             f"**Front wall**: {walls['front_height']}mm (studs {n['front_stud']}mm)",
             f"**Rear wall**: {walls['rear_height']}mm (studs {n['rear_stud']}mm)",
             f"**Roof fall**: {n['rise']}mm over the {n['run']}mm between rafter bearings = ~{pitch}",
@@ -130,6 +169,7 @@ def document_claims(p, d):
             f"**~{n['overall']}mm** |",
             f"**Margin at the critical point is ~{margin}mm.**",
             f"**{p['site']['rear_boundary']}mm from the rear boundary**",
+            f"~{n['trim_to_boundary']}mm at the corner trim",
         ],
         "02-foundations.md": [
             f"~{margin}mm of margin",
@@ -148,8 +188,23 @@ def document_claims(p, d):
             f"x ~{n['opening_height']}mm high above the floor deck",
             f"= {walls['front_height']}mm wall height",
             f"**Cripples**: {n['cripple']}mm",
+            f"| Rear | 1200 + 1200 + 800 | {n['rear_osb']}mm |",
+            f"| {n['rear_cladding']}mm | {d['rear_cladding_area']:.2f}m² |",
+            f"| Top of rear sheathing | {walls['rear_osb_top']}mm |",
+            f"| Top of front sheathing, battens and cladding | {walls['front_layers_top']}mm |",
+            f"plus 780mm strip above door | {n['front_osb']}mm |",
+            f"stop {walls['rear_height'] - walls['rear_osb_top']}mm below",
+            f"only ~{n['rear_osb_room']}mm",
+            f"12 are ~{n['eaves_block']}mm long and the 4 in the end bays ~{n['end_block']}mm",
+            f"| Top of rear battens | {walls['rear_batten_top']}mm |",
+            f"| Top of rear cladding | {walls['rear_cladding_top']}mm |",
+            f"| Gap above rear blocks | ~{n['rear_gap']}-{n['rear_gap_inner']}mm |",
+            f"| Gap above front blocks | ~{n['front_gap']}-{n['front_gap_outer']}mm |",
+            f"{n['gable_board']}mm long",
+            f"~{n['trim_to_boundary']}mm to the boundary",
         ],
         COSTINGS: [
+            f"~{n['eaves_block']}mm (12) and ~{n['end_block']}mm (4)",
             f"| {n['front_stud']}mm | 8 |",
             f"| {n['rear_stud']}mm | 9 |",
             f"| {min(studs)}-{max(studs)}mm | 10 |",
@@ -164,6 +219,18 @@ def document_claims(p, d):
             "Centreline lengths: " + ", ".join(map(str, studs)) + "mm",
             f"~{n['rafter']}mm long",
             f"{n['cripple']}mm cripples",
+            f"| Rear | 1200 + 1200 + 800 | {n['rear_osb']}mm |",
+            f"Finish {walls['front_layers_top']}mm above the deck at the front",
+            f"plus 780mm strip above door | {n['front_osb']}mm |",
+            f"top **{walls['rear_height'] - walls['rear_osb_top']}mm below",
+            f"Rear OSB stops {walls['rear_height'] - walls['rear_osb_top']}mm below",
+            f"~{n['eaves_block']}mm long, or ~{n['end_block']}mm",
+            f"deck by ~{n['head_overhang']}mm",
+            f"~{n['rear_gap']}-{n['rear_gap_inner']}mm at the rear, "
+            f"~{n['front_gap']}-{n['front_gap_outer']}mm at the front",
+            f"{walls['rear_batten_top']}mm above the deck",
+            f"{walls['rear_cladding_top']}mm above the deck",
+            f"{n['gable_board']}mm long",
             f"**{n['king_gap']}mm apart**",
             f"(design ~{n['zone_height']}mm)",
             f"It should be **~{round(d['zone_height'] - p['sheet']['roof_deck'] - p['sheet']['epdm'])}mm**",

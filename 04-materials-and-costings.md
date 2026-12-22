@@ -44,6 +44,14 @@ Cutting list for the 2.4m lengths:
 *Each 3.0m length gives one 1450mm gable sole plate and one ~1478mm sloping top plate.
 Cripples above the door come from offcuts.*
 
+Keep these 47x75mm offcuts; the eaves blocks and vent noggins depend on them:
+
+| Piece | Length | Qty | From |
+|-------|--------|-----|------|
+| Eaves blocks | ~353mm (12) and ~330mm (4) | 16 | 9 rear stud, 6 gable stud and 1 header offcut |
+| Vent noggins | ~353mm | up to 6 | 4 plate and 2 trimmer offcuts |
+| Cripples | 147mm | 3 | Front stud offcuts |
+
 ### Roof
 
 | Product | Use | Qty | Unit Price | Subtotal |
@@ -59,12 +67,12 @@ offcuts supply the 10 outriggers (78mm).*
 
 | Product | Use | Qty | Unit Price | Subtotal |
 |---------|-----|-----|------------|----------|
-| 19x38mm Sawn Treated Batten 4.8m | Counter battens | 14 | £2.31 | £32.34 |
-| 47x50mm Treated 3.0m | Corner trim | 4 | £2.93 | £11.72 |
-| **Battens/trim subtotal** | | | | **£44.06** |
+| 19x38mm Sawn Treated Batten 4.8m | Counter battens | 16 | £2.31 | £36.96 |
+| 22x150mm Sawn Treated 2.4m | Corner trim, ripped in two | 4 | £5.04 | £20.16 |
+| **Battens/trim subtotal** | | | | **£57.12** |
 
-*27 full-height battens needed (8 front, 9 rear, 5 per gable); 14 lengths give 28. Pieces above
-the door come from offcuts.*
+*31 full-height battens needed (8 front, 9 rear, 7 per gable); 16 lengths give 32. Pieces above
+the door and around the vents come from offcuts.*
 
 ### Fascia & Barge Boards
 
@@ -74,7 +82,17 @@ the door come from offcuts.*
 | 22x150mm Sawn Treated 2.4m | Barge boards | 2 | £5.04 | £10.08 |
 | **Fascia/barge subtotal** | | | | **£25.20** |
 
-### **TOTAL STRUCTURAL TIMBER: £309.91 ex. VAT**
+### Temporary Bracing
+
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 47x50mm Treated 3.0m | Wall props, cut to suit | 6 | £2.93 | £17.58 |
+| 19x38mm Sawn Treated Batten 4.8m | Diagonals across the frames | 3 | £2.31 | £6.93 |
+| **Bracing subtotal** | | | | **£24.51** |
+
+*Reusable afterwards, for shelving for example. Leave it out if you have suitable timber.*
+
+### **TOTAL STRUCTURAL TIMBER: £347.48 ex. VAT**
 
 ---
 
@@ -96,11 +114,12 @@ See [03-structural-design.md](03-structural-design.md) for the layouts.*
 
 | Product | Use | Qty | Unit Price | Subtotal |
 |---------|-----|-----|------------|----------|
-| 25x150mm Shiplap Treated (per m) | Cladding | 161 | £3.26 | £524.86 |
-| **Cladding subtotal** | | | | **£524.86** |
+| 25x150mm Shiplap Treated (per m) | Cladding | 158 | £3.26 | £515.08 |
+| **Cladding subtotal** | | | | **£515.08** |
 
-*Net area ~21.0m² from the bottom of the floor frame to the roof, less the door. With 10%
-waste: 23.1m² ÷ 0.144m coverage = ~161 linear metres.*
+*Net area ~20.6m² from the bottom of the floor frame to the roof, less the door. With 10%
+waste: 22.7m² ÷ 0.144m coverage = ~158 linear metres. This relies on joining shorter boards over
+battens; full-length boards only, cut from 3.6m stock, would need ~176m.*
 
 ---
 
@@ -125,9 +144,9 @@ stainless). Confirm this for the screws below.
 
 | Product | Use | Qty | Unit Price | Subtotal |
 |---------|-----|-----|------------|----------|
-| 5x100mm screws 100/box | Framing, sole plates, ladder frames | 3 | £6.32 | £18.96 |
-| 5x80mm screws 200/box | Corners, trimmers, noggins | 1 | £7.09 | £7.09 |
-| 4x50mm screws 200/box | Floor and roof deck | 2 | £4.00 | £8.00 |
+| 5x100mm screws 100/box | Framing, sole plates, ladder frames, eaves blocks | 3 | £6.32 | £18.96 |
+| 5x80mm screws 200/box | Corners, trimmers, noggins, fascias | 1 | £7.09 | £7.09 |
+| 4x50mm screws 200/box | Floor and roof deck, rear OSB to floor frame | 2 | £4.00 | £8.00 |
 | M10x100mm Coach Screws 50/pk | Floor frame corners | 1 | £18.46 | £18.46 |
 | 47mm Mini Joist Hanger | Floor joists | 14 | £0.81 | £11.34 |
 | 100mm Hex Head Timber Screws | Rafter seats, header | 1 | £15.62 | £15.62 |
@@ -138,16 +157,21 @@ stainless). Confirm this for the screws below.
 
 | Item | Est. Price |
 |------|------------|
-| 50mm stainless ring-shank nails 2kg (cladding, trim) | £22.00 |
-| 5x70mm exterior screws 200/box (counter battens) | £8.00 |
-| 50mm galv ring-shank nails 2.5kg (wall OSB, fascia) | £15.00 |
+| 65mm stainless ring-shank nails 3kg (cladding, trim) ‡ | £33.00 |
+| 5x70mm exterior screws 200/box x2 (counter battens, ~220 plus trimmings) | £16.00 |
+| 50mm galv ring-shank nails 2.5kg (wall OSB, barge boards) | £15.00 |
 | 30mm galv square-twist nails 1kg (hangers, clips) | £8.00 |
 | Galvanised framing brackets x10 | £20.00 |
 | Rafter clips x18 | £30.00 |
-| Membrane tape + staples | £15.00 |
-| **Other fixings subtotal** | **£118.00** |
+| Membrane tape, flashing tape + staples | £15.00 |
+| **Other fixings subtotal** | **£137.00** |
 
-### **TOTAL FIXINGS: £200.02 ex. VAT**
+‡ Estimate, pro rata on the same rate per kg as before. Allow ~550 nails and check the count
+per kg before ordering.
+
+The tape and staples row has not been repriced for the flashing tape: get a quote.
+
+### **TOTAL FIXINGS: £219.02 ex. VAT**
 
 ---
 
@@ -190,9 +214,12 @@ larger than needed. Buy a cut length from a local merchant.*
 
 | Item | Source | Est. Price |
 |------|--------|------------|
-| Eaves vent strip + 2-3 wall louvres | Screwfix/Toolstation | ~£35 |
+| Insect mesh (~26m of 100mm strip) + 2-3 wall louvres | Screwfix/Toolstation | ~£35 |
 | End-grain preservative (1L) | B&Q/Screwfix | £8-£12 |
 | Exterior wood stain 5L x2 | B&Q/Screwfix | £40-£50 |
+
+*The £35 is an estimate carried over from the earlier vent strip and louvres, with louvres at
+£5-10 each. The mesh has not been priced: get a quote.*
 
 ---
 
@@ -204,11 +231,11 @@ Midpoints are used where a range is given.
 
 | Category | Source | Ex. VAT |
 |----------|--------|---------|
-| Structural timber | materialsmarket.com | £309.91 |
+| Structural timber | materialsmarket.com | £347.48 |
 | Sheet materials | materialsmarket.com | £217.29 |
-| Cladding (25x150mm shiplap) | materialsmarket.com | £524.86 |
+| Cladding (25x150mm shiplap) | materialsmarket.com | £515.08 |
 | Fixings (materialsmarket.com) | materialsmarket.com | £82.02 |
-| Fixings (other) | Screwfix etc. | £118.00 |
+| Fixings (other) | Screwfix etc. | £137.00 |
 | Roofing (EPDM, estimate) | Specialist | £160.00 |
 | Gutter + downpipe (estimate) | Screwfix etc. | £35.00 |
 | Ventilation | Screwfix etc. | £35.00 |
@@ -216,20 +243,20 @@ Midpoints are used where a range is given.
 | Foundation (deck blocks + anchors) | Merchant/specialist | £298.00 |
 | Door & hardware | Various | £110.00 |
 | Finishing | B&Q/Screwfix | £55.00 |
-| **Subtotal ex. VAT** | | **£1,975.08** |
-| **VAT (20%)** | | **£395.02** |
-| **TOTAL inc. VAT** | | **£2,370.10** |
-| **+ 10% contingency** | | **£2,607.11** |
+| **Subtotal ex. VAT** | | **£2,021.87** |
+| **VAT (20%)** | | **£404.37** |
+| **TOTAL inc. VAT** | | **£2,426.24** |
+| **+ 10% contingency** | | **£2,668.86** |
 
 ### Ground Screw Build
 
 | Category | Source | Ex. VAT |
 |----------|--------|---------|
-| Structural timber | materialsmarket.com | £309.91 |
+| Structural timber | materialsmarket.com | £347.48 |
 | Sheet materials | materialsmarket.com | £217.29 |
-| Cladding (25x150mm shiplap) | materialsmarket.com | £524.86 |
+| Cladding (25x150mm shiplap) | materialsmarket.com | £515.08 |
 | Fixings (materialsmarket.com) | materialsmarket.com | £82.02 |
-| Fixings (other) | Screwfix etc. | £118.00 |
+| Fixings (other) | Screwfix etc. | £137.00 |
 | Roofing (EPDM, estimate) | Specialist | £160.00 |
 | Gutter + downpipe (estimate) | Screwfix etc. | £35.00 |
 | Ventilation | Screwfix etc. | £35.00 |
@@ -237,10 +264,10 @@ Midpoints are used where a range is given.
 | Foundation (ground screws + gravel) | Merchant/specialist | £460.00 |
 | Door & hardware | Various | £110.00 |
 | Finishing | B&Q/Screwfix | £55.00 |
-| **Subtotal ex. VAT** | | **£2,137.08** |
-| **VAT (20%)** | | **£427.42** |
-| **TOTAL inc. VAT** | | **£2,564.50** |
-| **+ 10% contingency** | | **£2,820.95** |
+| **Subtotal ex. VAT** | | **£2,183.87** |
+| **VAT (20%)** | | **£436.77** |
+| **TOTAL inc. VAT** | | **£2,620.64** |
+| **+ 10% contingency** | | **£2,882.70** |
 
 ---
 
@@ -253,13 +280,13 @@ Midpoints are used where a range is given.
 | 47x75mm Treated 3.0m | 2 | £4.39 | £8.78 |
 | 47x75mm Treated 2.4m † | 30 | £3.51 | £105.30 |
 | 47x100mm C24 Treated 2.4m | 12 | £4.69 | £56.28 |
-| 19x38mm Sawn Treated Batten 4.8m | 14 | £2.31 | £32.34 |
-| 47x50mm Treated 3.0m | 4 | £2.93 | £11.72 |
+| 19x38mm Sawn Treated Batten 4.8m | 19 | £2.31 | £43.89 |
+| 47x50mm Treated 3.0m | 6 | £2.93 | £17.58 |
 | 22x150mm Sawn Treated 3.6m | 2 | £7.56 | £15.12 |
-| 22x150mm Sawn Treated 2.4m | 2 | £5.04 | £10.08 |
+| 22x150mm Sawn Treated 2.4m | 6 | £5.04 | £30.24 |
 | 18mm OSB3 2440x1220mm | 7 | £17.75 | £124.25 |
 | 11mm OSB3 2440x1220mm | 8 | £11.63 | £93.04 |
-| 25x150mm Shiplap Treated (per m) | 161 | £3.26 | £524.86 |
+| 25x150mm Shiplap Treated (per m) | 158 | £3.26 | £515.08 |
 | 5x100mm screws 100/box | 3 | £6.32 | £18.96 |
 | 5x80mm screws 200/box | 1 | £7.09 | £7.09 |
 | 4x50mm screws 200/box | 2 | £4.00 | £8.00 |
@@ -267,8 +294,8 @@ Midpoints are used where a range is given.
 | 47mm Mini Joist Hanger | 14 | £0.81 | £11.34 |
 | 100mm Hex Head Timber Screws | 1 | £15.62 | £15.62 |
 | 3x30mm screws 200/box | 1 | £2.55 | £2.55 |
-| **materialsmarket.com total** | | | **£1,134.08** |
-| **+ VAT (20%)** | | | **£1,360.90** |
+| **materialsmarket.com total** | | | **£1,161.87** |
+| **+ VAT (20%)** | | | **£1,394.24** |
 
 *Delivery charges will apply - check delivery to your Scottish postcode.*
 
@@ -280,10 +307,10 @@ Midpoints are used where a range is given.
 |------|---------|----------|
 | EPDM membrane 2.4m x 3.8m minimum + adhesive + trims | £160 | £192 |
 | Deck blocks x10, gravel, fabric, ground anchors | £298 | £358 |
-| Nails, clips, brackets, batten screws, tape | £118 | £142 |
+| Nails, clips, brackets, batten screws, tape | £137 | £164 |
 | Gutter + downpipe | £35 | £42 |
-| Eaves vent + wall louvres | £35 | £42 |
+| Insect mesh + wall louvres | £35 | £42 |
 | Breathable membrane (~30m²) | £30 | £36 |
 | Door + hinges, lock, bolts | £110 | £132 |
 | End-grain preservative + stain | £55 | £66 |
-| **Total** | **£841** | **£1009** |
+| **Total** | **£860** | **£1031** |

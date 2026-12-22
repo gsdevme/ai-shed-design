@@ -7,59 +7,62 @@
 - **Town and Country Planning (Scotland) Act 1997**
 - **Building (Scotland) Regulations 2004** (as amended)
 
-Reference: [mygov.scot - Build a shed, garage or greenhouse](https://www.mygov.scot/build-shed-garage-greenhouse)
+References:
+- [mygov.scot - Build a shed, garage or greenhouse](https://www.mygov.scot/build-shed-garage-greenhouse)
+- [Planning Circular 1/2024 - Householder permitted development rights](https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/4/)
+
+Check the figures below against the current circular, or with the council, before building.
 
 ---
 
 ## 1. Height Restrictions (CRITICAL)
 
-Since the shed is positioned **within 2m of the boundary** (at 600mm / 0.6m):
-
 | Rule | Limit | Our Design | Status |
 |------|-------|------------|--------|
-| Max height at any point (within 2m of boundary) | **2500mm** | ~2500mm (front overhang tip) | PASS |
-| Max eaves height | **2500mm** | 2364mm (high side top of rafter) | PASS |
-| Standard pitched roof max (if >2m from boundary) | 4000mm | N/A | N/A |
+| Any part **within 1m of a boundary** | **2500mm** | ~2434mm | PASS |
+| Eaves height | 3000mm | ~2670mm (front wall, top of roof) | PASS |
+| Overall height | 4000mm | ~2720mm (front overhang tip) | PASS |
 
-**The 2500mm limit is absolute** - no part of the structure (including roof covering,
-fascia, ridge cap, overhang tip) may exceed this height when sited within 2m of a boundary.
+The 2500mm limit applies only to the **part** of the shed within 1m of a boundary, not to
+the whole building. The rear wall frame is 600mm from the rear boundary, so the limit
+covers the rear overhang and the rear 400mm of the shed. The side boundaries are 8m+ away
+and have no effect.
 
-### Height build-up from ground to highest point
+### Height build-up
 
-| Layer | Height | Cumulative |
-|-------|--------|------------|
-| Foundation clearance (deck blocks recessed into gravel) | 100mm | 100mm |
-| Floor joists (47x100mm) | 100mm | 200mm |
-| Floor deck (18mm OSB3) | 18mm | 218mm |
-| High wall (sole plate + studs + top plate) | 2146mm | 2364mm |
-| Rafter depth (47x100mm sitting on top plate) | 100mm | 2464mm |
-| Front overhang rise (250mm at 3.6°) | 16mm | 2480mm |
-| Roof deck (18mm OSB3) | 18mm | 2498mm |
-| EPDM membrane | 2mm | **~2500mm** |
+Common to all points: 150mm clearance + 100mm joists + 18mm deck = **268mm** to floor deck.
+The roof adds ~122mm vertically above the rafter underside (100mm rafter and 18mm OSB3
+measured at 11.1°, plus 2mm EPDM).
 
-The design uses the full 2500mm allowance. **Any increase to foundation height
-or wall height will breach the limit.** The 100mm foundation clearance is the
-maximum permissible for this wall/roof configuration.
+| Point | Floor deck | Rafter underside above deck | Roof | **Total** |
+|-------|-----------|-----------------------------|------|-----------|
+| Rear overhang tip (150mm behind rear wall) | 268mm | 1936mm | 122mm | **~2326mm** |
+| 1m from rear boundary (400mm in from rear wall) | 268mm | 2044mm | 122mm | **~2434mm** |
+| Front wall (outer face) | 268mm | 2280mm | 122mm | **~2670mm** |
+| Front overhang tip (250mm beyond front wall) | 268mm | 2329mm | 122mm | **~2720mm** |
 
-Key measurements from floor deck:
-- High wall (to top of top plate): **2146mm** — internal headroom 2052mm (6'9")
-- Low wall (to top of top plate): **2046mm** — internal headroom 1952mm (6'5")
-- Roof pitch: **3.6°** (100mm fall over 1600mm)
+**Margin at the critical point is ~66mm.** It has to absorb edge trims, uneven ground and
+setting-out error, so:
+
+- Do not move the shed closer to the rear boundary
+- Do not raise the 150mm ground clearance
+- On sloping ground, measure from the lowest ground beside the shed to be safe
 
 ---
 
 ## 2. Ground Coverage (50% Rule)
 
-Total ground area covered by **all** outbuildings and extensions (excluding the original
-dwelling) must not exceed **50% of the original curtilage**.
+Ancillary buildings, existing extensions and other development must not cover more than
+**50% of the relevant curtilage**. For a back garden shed this normally means the **rear
+curtilage** only, not the whole plot.
 
 | Factor | Value |
 |--------|-------|
-| Shed floor area | 5.12m² |
-| Typical garden (e.g. 100m²) | 5.1% coverage |
+| Shed footprint over cladding | ~5.7m² |
+| Example 100m² rear garden | 5.7% coverage |
 
-**Action required**: Calculate your total curtilage area and sum all existing outbuildings,
-extensions, and hard standings to confirm the 50% limit is not breached.
+**Action required**: Measure the rear curtilage and add up existing outbuildings and
+extensions to confirm the 50% limit is not breached.
 
 ---
 
@@ -68,12 +71,13 @@ extensions, and hard standings to confirm the 50% limit is not breached.
 There is **no minimum setback requirement** under Scottish permitted development for
 outbuildings. You can build right up to the boundary line, subject to:
 
-- The 2500mm height limit applying within 2m of boundary
-- Title deed restrictions (check for restrictive covenants)
-- Civil law considerations (right to light, nuisance)
+- The 2500mm height limit on any part within 1m of a boundary
+- Title deed conditions (real burdens)
+- Civil law considerations (nuisance, access for maintenance)
 - Accurate boundary verification
 
-Our design at **600mm from boundary** is fully compliant with setback rules.
+Our design is **600mm from the rear boundary** measured to the frame. Cladding reduces the
+gap to ~545mm, and the roof overhang and gutter to roughly 350mm.
 
 ---
 
@@ -81,10 +85,10 @@ Our design at **600mm from boundary** is fully compliant with setback rules.
 
 The shed must be:
 
-- [x] To the **rear or side** of the dwelling (NOT forward of the principal elevation)
-- [x] Used for purposes **incidental to the enjoyment** of the house (storage, workshop)
-- [x] **NOT** used as separate living accommodation, business premises, or commercial use
-- [x] Property must be a **dwellinghouse** (not a flat or maisonette)
+- [ ] To the **rear or side** of the dwelling (NOT forward of the principal elevation)
+- [ ] Used for purposes **incidental to the enjoyment** of the house (storage, workshop)
+- [ ] **NOT** used as separate living accommodation, business premises, or commercial use
+- [ ] Property must be a **dwellinghouse** (not a flat or maisonette)
 
 ---
 
@@ -101,39 +105,56 @@ and standard roofing materials are acceptable.
 **You MUST check** whether your property is:
 
 ### Conservation Area
-- PD rights for outbuildings are often restricted
-- Sheds may require planning permission if cubic content exceeds 10m³
-- Our shed volume: ~5.12m² × 2.0m avg height = **~10.2m³** - could exceed limit
-- Check with local council planning department
+- An ancillary building is PD only if its footprint does not exceed **8m²**
+- Our footprint is ~5.7m² over cladding: **within the limit**
+- Check with the council planning department for any further local restrictions
 
 ### Listed Building
-- Listed building consent is almost certainly required for any structure in the curtilage
-- PD rights are severely restricted
+- The PD footprint limit within the curtilage of a listed building is **4m²**
+- Our shed **exceeds** this, so planning permission would be needed
+- Listed building consent may also be needed
 - Contact local council before proceeding
 
 ---
 
-## 7. Pre-Build Checklist
+## 7. Building Warrant
 
-- [ ] Confirm property is NOT in a conservation area (or apply for planning permission)
-- [ ] Confirm property is NOT listed (or apply for listed building consent)
-- [ ] Check title deeds for restrictive covenants on outbuildings/boundary setbacks
-- [ ] Check for Article 4 Directions removing PD rights in your area
-- [ ] Optionally apply for **Certificate of Lawful Development** for formal PD confirmation
-- [ ] Calculate total curtilage coverage including all existing outbuildings
-- [ ] Verify exact boundary position (consider professional survey if uncertain)
+This is separate from planning permission. A detached single-storey building ancillary to a
+house is generally exempt from building regulations up to **8m²**, unless it:
+
+- is within 1m of the house (unless it is also at least 1m from any boundary), or
+- contains sleeping accommodation
+
+Our shed is under 8m², so it should be exempt if it stands **more than 1m from the house**.
+Confirm with the council building standards team if in doubt. See the
+[Building Standards Technical Handbook, section 0.3](https://www.gov.scot/publications/building-standards-technical-handbook-2022-domestic/0-general/0-3-exempted-buildings-services-fittings-equipment/).
+
+---
+
+## 8. Pre-Build Checklist
+
+- [ ] Confirm whether the property is in a conservation area
+- [ ] Confirm property is NOT listed (or apply for the consents needed)
+- [ ] Check title deeds for burdens on outbuildings or boundary setbacks
+- [ ] Check for Article 4 Directions or planning conditions removing PD rights
+- [ ] Confirm the shed is more than 1m from the house
+- [ ] Optionally apply for a **Certificate of Lawfulness** for formal PD confirmation
+- [ ] Calculate rear curtilage coverage including existing outbuildings
+- [ ] Verify exact rear boundary position (consider professional survey if uncertain)
 - [ ] Check underground utilities - use [linesearchbeforeudig.co.uk](https://linesearchbeforeudig.co.uk)
 
 ---
 
-## 8. Summary
+## 9. Summary
 
 | Requirement | Compliant? | Notes |
 |-------------|-----------|-------|
-| Planning permission | Not required | Under PD Class 3A |
-| Height limit (2.5m within 2m of boundary) | Yes | Max ~2500mm (see build-up table) |
-| 50% curtilage coverage | Check | Depends on total site coverage |
+| Planning permission | Not expected | Class 3A, subject to the checks below |
+| 2.5m limit within 1m of boundary | Yes | ~2434mm at the critical point |
+| 3m eaves / 4m overall limits | Yes | ~2670mm / ~2720mm |
+| 50% rear curtilage coverage | Check | Depends on existing development |
 | Positioning (rear/side) | Check | Must not be forward of principal elevation |
 | Incidental use | Yes | Storage/workshop |
-| Conservation area check | **DO THIS** | Could affect PD rights |
-| Listed building check | **DO THIS** | Could require consent |
+| Building warrant | Check | Exempt if more than 1m from the house |
+| Conservation area | Check | Within the 8m² limit |
+| Listed building | **DO THIS** | Exceeds the 4m² limit |

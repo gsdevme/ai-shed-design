@@ -3,62 +3,59 @@
 ## Project Summary
 
 A timber-framed garden shed designed to comply with Scottish permitted development
-regulations, positioned within 600mm of the boundary.
+regulations. The rear wall is 600mm from the rear boundary; both side boundaries are
+more than 8m away.
 
 ## Key Requirements
 
 | Requirement | Specification |
 |-------------|--------------|
-| **External dimensions** | 3200mm x 1600mm (10'6" x 5'3") |
-| **Internal dimensions** | ~3106mm x 1506mm (10'2" x 4'11") |
-| **Minimum internal width** | 1200mm (3'11") - exceeded at 1506mm |
-| **Floor area** | 5.12m² (55.1 sq ft) |
-| **Roof type** | Mono-pitch (pent/lean-to) |
-| **Boundary distance** | Max 600mm (within 2m threshold) |
-| **Door** | Single, ~762-768mm (2'6") wide |
+| **Frame dimensions** | 3200mm x 1600mm (10'6" x 5'3") |
+| **Overall dimensions over cladding** | ~3310mm x 1710mm |
+| **Internal dimensions (between studs)** | 3050mm x 1450mm (10'0" x 4'9") |
+| **Minimum internal width** | 1200mm (3'11") - exceeded at 1450mm |
+| **Frame footprint** | 5.12m² (~5.7m² over cladding) |
+| **Roof type** | Mono-pitch (pent), ~11°, falling to the rear |
+| **Rear boundary distance** | 600mm from frame (~545mm from cladding) |
+| **Side boundary distance** | 8m+ both sides |
+| **Door** | Single, 762mm x 1981mm (2'6" x 6'6"), centred in front wall |
 | **Base frame** | 4x2 / 47x100mm treated C24 |
 | **Wall framing** | 3x2 / 47x75mm treated C24 |
-| **Foundation** | Ground screws, spikes, or deck blocks (no concrete) |
-| **Max overall height** | 2500mm (Scottish PD limit within 2m of boundary) |
-| **Foundation clearance** | 100mm (deck blocks recessed into gravel) |
+| **Foundation** | 10 deck blocks plus ground anchors (no concrete pour) |
+| **Height limit** | 2500mm for any part within 1m of a boundary; 4000mm elsewhere |
+| **Ground clearance** | 150mm |
 
 ## Design Heights (Mono-Pitch)
 
 ```
-        High side          Low side
-        (front)           (boundary)
-          │                   │
-  2146mm ─┤ ╲                 │─ 2046mm
-          │   ╲  3.6° pitch   │
-          │     ╲             │
-          │       ╲           │
-          │         ╲         │
-          │           ╲       │
-          │             ╲     │
-  ════════╧═══════════════╧════
-          ◄── 1600mm ──►
+     FRONT (door, garden side)          REAR (boundary side)
+
+     2280mm ─┐╲
+             │  ╲
+             │     ╲      ~11° pitch
+             │        ╲
+             │           ╲
+             │              ╲┌─ 1980mm
+             │               │
+             │               │
+     ════════╧═══════════════╧════  floor deck
+             ◄──── 1600mm ───►      ◄─ 600mm ─► boundary
 ```
 
-Wall heights measured from floor deck to top of top plate:
-- **High wall** (away from boundary): 2146mm — internal headroom 2052mm (6'9")
-- **Low wall** (toward boundary): 2046mm — internal headroom 1952mm (6'5")
-- **Roof fall**: 100mm over 1600mm = 3.6° pitch
-- **Maximum height from ground**: ~2500mm (at front overhang tip)
+Wall heights are measured from the floor deck to the top of the top plate:
+- **Front wall**: 2280mm (studs 2186mm)
+- **Rear wall**: 1980mm (studs 1886mm), about 6'6" to the underside of the rafters
+- **Roof fall**: 300mm over the 1525mm between rafter bearings = ~11.1°
 
-### Height Compliance Check (ground to highest point)
+### Height Compliance Check
 
-| Layer | Height |
-|-------|--------|
-| Foundation clearance | 100mm |
-| Floor joists (47x100mm) | 100mm |
-| Floor deck (18mm OSB) | 18mm |
-| **Ground to floor deck** | **218mm** |
-| High wall (sole plate + studs + top plate) | 2146mm |
-| Rafter depth (47x100mm on top plate) | 100mm |
-| Front overhang rise (250mm at 3.6°) | 16mm |
-| Roof deck (18mm OSB) | 18mm |
-| EPDM membrane | 2mm |
-| **Total from ground to highest point** | **~2500mm** |
+| Location | Height above ground | Limit | Margin |
+|----------|--------------------|-------|--------|
+| Rear overhang tip | ~2326mm | 2500mm | ~174mm |
+| Point 1m from rear boundary | **~2434mm** | **2500mm** | **~66mm** |
+| Front overhang tip (highest point) | **~2720mm** | 4000mm | ~1280mm |
+
+See [01-planning-regulations.md](01-planning-regulations.md) for the calculation.
 
 ## Documentation Index
 
@@ -72,13 +69,11 @@ Wall heights measured from floor deck to top of top plate:
 
 ## Dimensional Rationale
 
-The 3200mm x 1600mm external footprint was chosen for material efficiency:
-
-- **3200mm length**: Cut from 3.6m timber (400mm offcut usable for noggins)
-- **1600mm width**: Efficient use of 2440x1220mm sheet materials
-- **Sheet coverage**: 3 sheets of 18mm OSB3 cover the floor; 2-3 sheets cover the roof
+- **3200mm length**: Cut from 3.6m timber
+- **1600mm width**: Two 1506mm joists come from each 3.6m length
 - **Stud spacing**: 400mm centres divides evenly into both dimensions
-- **Internal width of 1506mm** comfortably exceeds the 1200mm minimum requirement
+- **Sheet joints**: Sheets are trimmed so that joints land on joists, studs or rafters
+- **Centred door**: Leaves a 1210mm wide panel each side, one OSB sheet per side
 
 ## All Measurements
 

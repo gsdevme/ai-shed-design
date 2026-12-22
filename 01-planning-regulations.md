@@ -21,7 +21,7 @@ Check the figures below against the current circular, or with the council, befor
 |------|-------|------------|--------|
 | Any part **within 1m of a boundary** | **2500mm** | ~2434mm | PASS |
 | Eaves height | 3000mm | ~2670mm (front wall, top of roof) | PASS |
-| Overall height | 4000mm | ~2720mm (front overhang tip) | PASS |
+| Overall height | 4000mm | ~2719mm (front overhang tip) | PASS |
 
 The 2500mm limit applies only to the **part** of the shed within 1m of a boundary, not to
 the whole building. The rear wall frame is 600mm from the rear boundary, so the limit
@@ -39,7 +39,7 @@ measured at 11.1°, plus 2mm EPDM).
 | Rear overhang tip (150mm behind rear wall) | 268mm | 1936mm | 122mm | **~2326mm** |
 | 1m from rear boundary (400mm in from rear wall) | 268mm | 2044mm | 122mm | **~2434mm** |
 | Front wall (outer face) | 268mm | 2280mm | 122mm | **~2670mm** |
-| Front overhang tip (250mm beyond front wall) | 268mm | 2329mm | 122mm | **~2720mm** |
+| Front overhang tip (250mm beyond front wall) | 268mm | 2329mm | 122mm | **~2719mm** |
 
 **Margin at the critical point is ~66mm.** It has to absorb edge trims, uneven ground and
 setting-out error, so:
@@ -151,7 +151,7 @@ Confirm with the council building standards team if in doubt. See the
 |-------------|-----------|-------|
 | Planning permission | Not expected | Class 3A, subject to the checks below |
 | 2.5m limit within 1m of boundary | Yes | ~2434mm at the critical point |
-| 3m eaves / 4m overall limits | Yes | ~2670mm / ~2720mm |
+| 3m eaves / 4m overall limits | Yes | ~2670mm / ~2719mm |
 | 50% rear curtilage coverage | Check | Depends on existing development |
 | Positioning (rear/side) | Check | Must not be forward of principal elevation |
 | Incidental use | Yes | Storage/workshop |

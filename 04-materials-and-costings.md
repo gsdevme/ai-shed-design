@@ -1,187 +1,176 @@
 # Materials List & Costings
 
-All prices from [materialsmarket.com](https://materialsmarket.com/) unless noted.
-Prices shown **ex. VAT** with inc. VAT total at bottom. Add 20% for VAT.
+Prices are from [materialsmarket.com](https://materialsmarket.com/) unless noted, and
+exclude VAT until the summaries. Items from other suppliers are estimates. **Check every
+price before ordering.**
+
+† 2.4m 47x75mm is priced pro rata from the 3.0m and 3.6m lengths; confirm stock and price.
 
 ---
 
 ## 1. Structural Timber
 
-### Floor Frame (47x100mm C24 Treated)
+### Floor Frame
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Perimeter - long sides | 47x100mm C24 Treated | 3.6m | 2 | £7.03 | £14.06 |
-| Perimeter - short ends | 47x100mm C24 Treated | 2.4m | 2 | £4.69 | £9.38 |
-| Intermediate joists | 47x100mm C24 Treated | 2.4m | 4 | £4.69 | £18.76 |
-| Intermediate joists | 47x100mm C24 Treated | 3.0m | 2 | £5.86 | £11.72 |
-| Noggins | From offcuts | - | - | £0.00 | £0.00 |
-| **Floor timber subtotal** | | | | | **£53.92** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 47x100mm C24 Treated 3.6m | 2 long sides | 2 | £7.03 | £14.06 |
+| 47x100mm C24 Treated 3.6m | 2 short ends + 7 joists | 5 | £7.03 | £35.15 |
+| **Floor timber subtotal** | | | | **£49.21** |
 
-*Note: 7 joists needed at 1506mm each. Cut 4 from 2.4m stock (894mm offcuts = noggins) and
-3 from 2x 3.0m stock (each 3.0m gives 1x 1506mm joist + 1x 1494mm offcut for spare/noggins).
-Actually 2x 3.0m gives only 2 joists. Need 1 more → use offcut from perimeter 3.6m cut.
-Total: 4x 2.4m + 2x 3.0m = 6 joists from these. 7th joist from 3.6m perimeter offcuts (2x 400mm
-offcuts = not long enough). Buy 1 extra 2.4m: 5x 2.4m + 2x 3.0m = 7 joists + offcuts for noggins.*
+*Each 3.6m length gives two 1506mm pieces: 5 lengths = 10 pieces for the 9 needed. The spare
+piece and the ~588mm offcuts supply the 8 floor noggins.*
 
-**Revised floor calculation:**
+### Wall Framing
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Perimeter - long sides | 47x100mm C24 Treated | 3.6m | 2 | £7.03 | £14.06 |
-| Perimeter - short ends + joists | 47x100mm C24 Treated | 2.4m | 5 | £4.69 | £23.45 |
-| Joists (2 per length) | 47x100mm C24 Treated | 3.0m | 2 | £5.86 | £11.72 |
-| **Floor timber subtotal** | | | **9** | | **£49.23** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 47x75mm Treated 3.6m | Top/sole plates, long walls | 4 | £5.27 | £21.08 |
+| 47x75mm Treated 3.0m | Top/sole plates, gables | 2 | £4.39 | £8.78 |
+| 47x75mm Treated 2.4m † | Studs, trimmers, header | 30 | £3.51 | £105.30 |
+| **Wall timber subtotal** | | | | **£135.16** |
 
-### Wall Framing (47x75mm C24 Treated)
+Cutting list for the 2.4m lengths:
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Top/sole plates - long walls | 47x75mm Treated | 3.6m | 4 | £5.27 | £21.08 |
-| Top/sole plates - gable ends | 47x75mm Treated | 3.0m | 4 | £4.39 | £17.56 |
-| Studs - high wall (9 studs) | 47x75mm Treated | 3.0m | 5 | £4.39 | £21.95 |
-| Studs - low wall (9 studs) | 47x75mm Treated | 3.0m | 5 | £4.39 | £21.95 |
-| Studs - gable ends (6 intermediate) | 47x75mm Treated | 3.0m | 3 | £4.39 | £13.17 |
-| Door frame (king + trimmer studs, header) | 47x75mm Treated | 3.0m | 2 | £4.39 | £8.78 |
-| **Wall timber subtotal** | | | **23** | | **£104.49** |
+| Piece | Length | Qty |
+|-------|--------|-----|
+| Front wall full-height studs (6 regular + 2 king) | 2186mm | 8 |
+| Rear wall studs | 1886mm | 9 |
+| Gable studs (5 per gable) | 1890-2166mm | 10 |
+| Door trimmers | 1945mm | 2 |
+| Header (2 pieces from one length) | 874mm | 1 length |
+| **Lengths needed** | | **30** |
 
-*Stud cutting notes:*
-- *High wall studs (2052mm): 1 per 3.0m length (948mm offcut each)*
-- *Low wall studs (1952mm): 1 per 3.0m length (1048mm offcut each)*
-- *Gable studs: variable heights (1952-2052mm), 1 per 3.0m length*
-- *Door king studs (2052mm) + trimmer studs (~2000mm): 2x 3.0m lengths*
-- *Many offcuts available for blocking, header, and noggins*
+*Each 3.0m length gives one 1450mm gable sole plate and one ~1478mm sloping top plate.
+Cripples above the door come from offcuts.*
 
-### Roof (47x100mm C24 Treated)
+### Roof
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Rafters (9 at ~2000mm each) | 47x100mm C24 Treated | 2.4m | 9 | £4.69 | £42.21 |
-| **Roof timber subtotal** | | | **9** | | **£42.21** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 47x100mm C24 Treated 2.4m | 9 rafters + 2 fly rafters | 11 | £4.69 | £51.59 |
+| 47x100mm C24 Treated 2.4m | Roof noggins + outriggers | 1 | £4.69 | £4.69 |
+| **Roof timber subtotal** | | | | **£56.28** |
+
+*The extra length and two 400mm floor frame offcuts supply 8 roof noggins (~353mm). Rafter
+offcuts supply the 10 outriggers (78mm).*
 
 ### Counter Battens & Trim
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Counter battens (over membrane, at stud positions) | 19x38mm Sawn Treated Batten | 4.8m | 10 | £2.31 | £23.10 |
-| Corner trim | 47x50mm Treated | 3.0m | 4 | £2.93 | £11.72 |
-| **Battens/trim subtotal** | | | **14** | | **£34.82** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 19x38mm Sawn Treated Batten 4.8m | Counter battens | 14 | £2.31 | £32.34 |
+| 47x50mm Treated 3.0m | Corner trim | 4 | £2.93 | £11.72 |
+| **Battens/trim subtotal** | | | | **£44.06** |
 
-*Each 4.8m batten gives 2 counter battens for 2.0-2.1m walls - near zero waste.*
+*27 full-height battens needed (8 front, 9 rear, 5 per gable); 14 lengths give 28. Pieces above
+the door come from offcuts.*
 
-### Fascia & Barge Boards (22x150mm Sawn Treated)
+### Fascia & Barge Boards
 
-| Item | Product | Length | Qty | Unit Price | Subtotal |
-|------|---------|--------|-----|------------|----------|
-| Fascia boards - eaves | 22x150mm Sawn Treated | 3.6m | 2 | £7.56 | £15.12 |
-| Barge boards - gable | 22x150mm Sawn Treated | 2.4m | 2 | £5.04 | £10.08 |
-| **Fascia/barge subtotal** | | | **4** | | **£25.20** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 22x150mm Sawn Treated 3.6m | Fascia boards | 2 | £7.56 | £15.12 |
+| 22x150mm Sawn Treated 2.4m | Barge boards | 2 | £5.04 | £10.08 |
+| **Fascia/barge subtotal** | | | | **£25.20** |
 
-### **TOTAL STRUCTURAL TIMBER: £255.95 ex. VAT**
+### **TOTAL STRUCTURAL TIMBER: £309.91 ex. VAT**
 
 ---
 
 ## 2. Sheet Materials
 
-| Item | Product | Size | Qty | Unit Price | Subtotal |
-|------|---------|------|-----|------------|----------|
-| Floor deck | 18mm OSB3 Structural | 2440x1220mm | 3 | £17.75 | £53.25 |
-| Wall sheathing (racking) | 11mm OSB3 Structural | 2440x1220mm | 7 | £11.63 | £81.41 |
-| Roof deck | 18mm OSB3 Structural | 2440x1220mm | 3 | £17.75 | £53.25 |
-| **Sheet materials subtotal** | | | **13** | | **£187.91** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 18mm OSB3 2440x1220mm | Floor deck | 3 | £17.75 | £53.25 |
+| 18mm OSB3 2440x1220mm | Roof deck | 4 | £17.75 | £71.00 |
+| 11mm OSB3 2440x1220mm | Wall sheathing | 8 | £11.63 | £93.04 |
+| **Sheet materials subtotal** | | | | **£217.29** |
 
-*Floor: 3200x1600mm = 5.12m² needs 2x full sheets + partial 3rd sheet.
-Walls: ~20.5m² total wall area needs 7 sheets (each 2.98m²).
-Roof: ~3450x2003mm (inc. overhangs) = 6.91m² needs 3 sheets.*
+*Sheets are trimmed so joints land on framing, which is why the roof needs 4 and the walls 8.
+See [03-structural-design.md](03-structural-design.md) for the layouts.*
 
 ---
 
 ## 3. Cladding (25x150mm Treated Shiplap)
 
-| Item | Product | Qty | Unit Price | Subtotal |
-|------|---------|-----|------------|----------|
-| 25x150mm Shiplap Treated | Per linear metre | 142m | £3.26 | **£462.92** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 25x150mm Shiplap Treated (per m) | Cladding | 161 | £3.26 | £524.86 |
+| **Cladding subtotal** | | | | **£524.86** |
 
-*25x150mm treated shiplap from materialsmarket.com at £3.26/m.
-144mm coverage per board. Wall area ~20.5m² (inc. 10% waste) ÷ 0.144m = ~142 linear metres.*
-
-### **Cladding total: £462.92 ex. VAT**
+*Net area ~21.0m² from the bottom of the floor frame to the roof, less the door. With 10%
+waste: 23.1m² ÷ 0.144m coverage = ~161 linear metres.*
 
 ---
 
-## 4. Roofing (EPDM Rubber Membrane - NOT on materialsmarket.com)
+## 4. Roofing & Rainwater (NOT on materialsmarket.com)
 
-| Item | Source | Size | Qty | Est. Price | Subtotal |
-|------|--------|------|-----|------------|----------|
-| ClassicBond EPDM kit | Specialist supplier | 3m x 3.05m | 1 | ~£137 | £137.00 |
-| **Roofing subtotal** | | | | | **~£137.00** |
+| Item | Size | Est. Price |
+|------|------|------------|
+| One-piece EPDM + adhesive + edge trims | **2.4m x 3.8m minimum** | ~£160.00 |
+| 75mm half-round gutter, brackets, downpipe | ~3.5m run | ~£35.00 |
+
+*A 3m x 3.05m EPDM kit is **too short** for this 3.45m long roof. The £160 is an estimate:
+get a quote for the correct size.*
 
 ---
 
 ## 5. Fixings & Hardware
 
+All fixings must be exterior grade and suitable for treated timber (coated, galvanised or
+stainless). Confirm this for the screws below.
+
 ### From materialsmarket.com
 
-| Item | Product | Pack | Qty | Unit Price | Subtotal |
-|------|---------|------|-----|------------|----------|
-| Frame assembly | 5x100mm Pozi screws | 100/box | 1 | £6.32 | £6.32 |
-| Frame assembly | 5x80mm Pozi screws | 200/box | 1 | £7.09 | £7.09 |
-| Cladding/deck nailing | 4x50mm Pozi screws | 200/box | 2 | ~£4.00 | £8.00 |
-| Sole plate to floor | 5x100mm Pozi screws | (above) | - | - | £0.00 |
-| Coach screws (corners) | M10x100mm | 50/pack | 1 | £18.46 | £18.46 |
-| Joist hangers | 47mm Mini Joist Hanger | each | 14 | £0.81 | £11.34 |
-| Hex timber screws | 100mm Hex Head | box | 1 | £15.62 | £15.62 |
-| Misc screws | 4x45mm Pozi screws | 200/box | 1 | £3.91 | £3.91 |
-| Misc screws | 3x30mm Pozi screws | 200/box | 1 | £2.55 | £2.55 |
-| **Fixings subtotal (materialsmarket.com)** | | | | | **£73.29** |
+| Product | Use | Qty | Unit Price | Subtotal |
+|---------|-----|-----|------------|----------|
+| 5x100mm screws 100/box | Framing, sole plates, ladder frames | 3 | £6.32 | £18.96 |
+| 5x80mm screws 200/box | Corners, trimmers, noggins | 1 | £7.09 | £7.09 |
+| 4x50mm screws 200/box | Floor and roof deck | 2 | £4.00 | £8.00 |
+| M10x100mm Coach Screws 50/pk | Floor frame corners | 1 | £18.46 | £18.46 |
+| 47mm Mini Joist Hanger | Floor joists | 14 | £0.81 | £11.34 |
+| 100mm Hex Head Timber Screws | Rafter seats, header | 1 | £15.62 | £15.62 |
+| 3x30mm screws 200/box | Vents, misc | 1 | £2.55 | £2.55 |
+| **materialsmarket.com fixings subtotal** | | | | **£82.02** |
 
-### From Other Suppliers (not stocked on materialsmarket.com)
+### From Other Suppliers
 
-| Item | Source | Est. Price |
-|------|--------|------------|
-| 50mm Stainless steel ring-shank nails (cladding) 2kg | Screwfix/Toolstation | ~£22.00 |
-| 40mm Clout nails (roof deck) 1kg | Screwfix/Toolstation | ~£6.00 |
-| Galvanised framing brackets/angles x10 | Screwfix/Toolstation | ~£20.00 |
-| Rafter clips x9 | Screwfix/Toolstation | ~£15.00 |
-| **Other fixings subtotal** | | **~£63.00** |
+| Item | Est. Price |
+|------|------------|
+| 50mm stainless ring-shank nails 2kg (cladding, trim) | £22.00 |
+| 5x70mm exterior screws 200/box (counter battens) | £8.00 |
+| 50mm galv ring-shank nails 2.5kg (wall OSB, fascia) | £15.00 |
+| 30mm galv square-twist nails 1kg (hangers, clips) | £8.00 |
+| Galvanised framing brackets x10 | £20.00 |
+| Rafter clips x18 | £30.00 |
+| Membrane tape + staples | £15.00 |
+| **Other fixings subtotal** | **£118.00** |
 
-### **TOTAL FIXINGS: ~£136.29 ex. VAT**
-
----
-
-## 6. Membranes
-
-| Item | Product | Size | Qty | Unit Price | Subtotal |
-|------|---------|------|-----|------------|----------|
-| DPM (under foundation) | 300mu 1200G Black DPM | 4m x 25m | 1 | £41.85 | £41.85 |
-| **Membranes subtotal** | | | | | **£41.85** |
-
-*Note: This is a 100m² roll - far more than needed for a 5.12m² shed footprint, but it's
-the smallest roll available on materialsmarket.com. Remainder useful for other projects.
-Alternative: 125mu (500G) at £28.51 if budget is tight (thinner but adequate for ground cover).*
-
-### Breathable Membrane (for walls - over OSB sheathing)
-
-| Item | Source | Size | Qty | Est. Price | Subtotal |
-|------|--------|------|-----|------------|----------|
-| Breathable membrane | Local merchant | ~25m² cut | 1 | ~£25.00 | £25.00 |
-
-*Full rolls (e.g. Tyvek Housewrap 1.4m x 100m = £120.86 on materialsmarket.com) are
-vastly oversized for this project. Buy a small cut from a local builders merchant instead.
-~23m² needed to wrap all four walls.*
+### **TOTAL FIXINGS: £200.02 ex. VAT**
 
 ---
 
-## 7. Foundation
+## 6. Breathable Membrane (walls)
 
-### Concrete Deck Blocks (Recommended - not on materialsmarket.com)
+| Item | Source | Size | Est. Price |
+|------|--------|------|------------|
+| Breathable membrane | Local merchant | ~30m² inc. laps | £30.00 |
 
-| Item | Source | Qty | Unit Price | Subtotal |
-|------|--------|-----|------------|----------|
-| Heavy-duty deck blocks | Builders merchant | 9 | £12-16 | £108-£144 |
-| MOT Type 1 gravel (0.5t) | Builders merchant | 1 | £40-60 | £40-£60 |
-| Landscape fabric | Builders merchant | 5m | £15-20 | £15-£20 |
-| **Foundation subtotal** | | | | **£163-£224** |
+*Full rolls (e.g. Tyvek Housewrap 1.4m x 100m = £120.86 on materialsmarket.com) are far
+larger than needed. Buy a cut length from a local merchant.*
+
+---
+
+## 7. Foundation (not on materialsmarket.com)
+
+| Item | Qty | Unit Price | Subtotal |
+|------|-----|------------|----------|
+| Heavy-duty deck blocks | 10 | £12-16 | £120-£160 |
+| MOT Type 1 / 20mm gravel | ~1 tonne | £60-90 | £60-£90 |
+| Landscape fabric 2m x 10m | 1 | £20-25 | £20-£25 |
+| Ground anchors + straps | 6 | £8-12 | £48-£72 |
+| **Foundation subtotal** | | | **£248-£347** |
 
 ---
 
@@ -189,7 +178,7 @@ vastly oversized for this project. Buy a small cut from a local builders merchan
 
 | Item | Source | Est. Price |
 |------|--------|------------|
-| Ledge & brace door (762mm) OR DIY build | Door supplier / DIY | £50-£90 |
+| Ledge & brace door (762x1981mm) OR DIY build | Door supplier / DIY | £50-£90 |
 | 3x heavy-duty tee hinges (300mm) | Screwfix/Toolstation | £12-£15 |
 | Rim lock or handle set | Screwfix/Toolstation | £10-£15 |
 | 2x tower bolts | Screwfix/Toolstation | £6-£12 |
@@ -197,107 +186,104 @@ vastly oversized for this project. Buy a small cut from a local builders merchan
 
 ---
 
-## 9. Finishing (not on materialsmarket.com)
+## 9. Ventilation & Finishing (not on materialsmarket.com)
 
 | Item | Source | Est. Price |
 |------|--------|------------|
+| Eaves vent strip + 2-3 wall louvres | Screwfix/Toolstation | ~£35 |
 | End-grain preservative (1L) | B&Q/Screwfix | £8-£12 |
 | Exterior wood stain 5L x2 | B&Q/Screwfix | £40-£50 |
-| **Finishing subtotal** | | **£48-£62** |
 
 ---
 
 ## Cost Summary
 
-### Standard Build (Shiplap cladding, EPDM roof, deck blocks)
+Midpoints are used where a range is given.
+
+### Standard Build (deck blocks)
 
 | Category | Source | Ex. VAT |
 |----------|--------|---------|
-| Structural timber | materialsmarket.com | £255.95 |
-| Sheet materials | materialsmarket.com | £187.91 |
-| Cladding (25x150mm shiplap) | materialsmarket.com | £462.92 |
-| Roofing (EPDM rubber) | Specialist | £137.00 |
-| Fixings (materialsmarket.com) | materialsmarket.com | £73.29 |
-| Fixings (other) | Screwfix etc. | £63.00 |
-| DPM membrane | materialsmarket.com | £41.85 |
-| Breathable membrane (walls) | Local merchant | £25.00 |
-| Foundation (deck blocks) | Builders merchant | £193.00 |
+| Structural timber | materialsmarket.com | £309.91 |
+| Sheet materials | materialsmarket.com | £217.29 |
+| Cladding (25x150mm shiplap) | materialsmarket.com | £524.86 |
+| Fixings (materialsmarket.com) | materialsmarket.com | £82.02 |
+| Fixings (other) | Screwfix etc. | £118.00 |
+| Roofing (EPDM, estimate) | Specialist | £160.00 |
+| Gutter + downpipe (estimate) | Screwfix etc. | £35.00 |
+| Ventilation | Screwfix etc. | £35.00 |
+| Breathable membrane | Local merchant | £30.00 |
+| Foundation (deck blocks + anchors) | Merchant/specialist | £298.00 |
 | Door & hardware | Various | £110.00 |
 | Finishing | B&Q/Screwfix | £55.00 |
-| **Subtotal ex. VAT** | | **£1,604.92** |
-| **VAT (20%)** | | **£320.98** |
-| **TOTAL inc. VAT** | | **£1,925.90** |
-| **+ 10% contingency** | | **£2,118.49** |
+| **Subtotal ex. VAT** | | **£1,975.08** |
+| **VAT (20%)** | | **£395.02** |
+| **TOTAL inc. VAT** | | **£2,370.10** |
+| **+ 10% contingency** | | **£2,607.11** |
 
-### Quality Build (Shiplap cladding, EPDM roof, ground screws)
+### Ground Screw Build
 
 | Category | Source | Ex. VAT |
 |----------|--------|---------|
-| Structural timber | materialsmarket.com | £255.95 |
-| Sheet materials | materialsmarket.com | £187.91 |
-| Cladding (25x150mm shiplap) | materialsmarket.com | £462.92 |
-| Roofing (EPDM rubber) | Specialist | £137.00 |
-| Fixings (materialsmarket.com) | materialsmarket.com | £73.29 |
-| Fixings (other) | Screwfix etc. | £63.00 |
-| DPM membrane | materialsmarket.com | £41.85 |
-| Breathable membrane (walls) | Local merchant | £25.00 |
-| Foundation (ground screws) | Specialist | £390.00 |
-| Door & hardware | Various | £120.00 |
-| Finishing | B&Q/Screwfix | £60.00 |
-| **Subtotal ex. VAT** | | **£1,816.92** |
-| **VAT (20%)** | | **£363.38** |
-| **TOTAL inc. VAT** | | **£2,180.30** |
-| **+ 10% contingency** | | **£2,398.33** |
+| Structural timber | materialsmarket.com | £309.91 |
+| Sheet materials | materialsmarket.com | £217.29 |
+| Cladding (25x150mm shiplap) | materialsmarket.com | £524.86 |
+| Fixings (materialsmarket.com) | materialsmarket.com | £82.02 |
+| Fixings (other) | Screwfix etc. | £118.00 |
+| Roofing (EPDM, estimate) | Specialist | £160.00 |
+| Gutter + downpipe (estimate) | Screwfix etc. | £35.00 |
+| Ventilation | Screwfix etc. | £35.00 |
+| Breathable membrane | Local merchant | £30.00 |
+| Foundation (ground screws + gravel) | Merchant/specialist | £460.00 |
+| Door & hardware | Various | £110.00 |
+| Finishing | B&Q/Screwfix | £55.00 |
+| **Subtotal ex. VAT** | | **£2,137.08** |
+| **VAT (20%)** | | **£427.42** |
+| **TOTAL inc. VAT** | | **£2,564.50** |
+| **+ 10% contingency** | | **£2,820.95** |
 
 ---
 
-## materialsmarket.com Order Summary (Mid-Range Build)
-
-Everything you can order from a single materialsmarket.com order:
+## materialsmarket.com Order Summary (Standard Build)
 
 | Product | Qty | Unit (ex. VAT) | Total (ex. VAT) |
 |---------|-----|----------------|-----------------|
-| 47x100mm C24 Treated 3.6m | 2 | £7.03 | £14.06 |
-| 47x100mm C24 Treated 2.4m | 14 | £4.69 | £65.66 |
-| 47x100mm C24 Treated 3.0m | 2 | £5.86 | £11.72 |
+| 47x100mm C24 Treated 3.6m | 7 | £7.03 | £49.21 |
 | 47x75mm Treated 3.6m | 4 | £5.27 | £21.08 |
-| 47x75mm Treated 3.0m | 19 | £4.39 | £83.41 |
-| 19x38mm Sawn Treated Batten 4.8m | 10 | £2.31 | £23.10 |
+| 47x75mm Treated 3.0m | 2 | £4.39 | £8.78 |
+| 47x75mm Treated 2.4m † | 30 | £3.51 | £105.30 |
+| 47x100mm C24 Treated 2.4m | 12 | £4.69 | £56.28 |
+| 19x38mm Sawn Treated Batten 4.8m | 14 | £2.31 | £32.34 |
 | 47x50mm Treated 3.0m | 4 | £2.93 | £11.72 |
-| 18mm OSB3 2440x1220mm | 3 | £17.75 | £53.25 |
-| 11mm OSB3 2440x1220mm (walls) | 7 | £11.63 | £81.41 |
-| 18mm OSB3 2440x1220mm (roof) | 3 | £17.75 | £53.25 |
-| 25x150mm Shiplap Treated (per m) | 142 | £3.26 | £462.92 |
-| 300mu DPM 4mx25m | 1 | £41.85 | £41.85 |
-| 5x100mm Pozi Screws 100/box | 1 | £6.32 | £6.32 |
-| 5x80mm Pozi Screws 200/box | 1 | £7.09 | £7.09 |
-| 4x45mm Pozi Screws 200/box | 2 | £3.91 | £7.82 |
-| 3x30mm Pozi Screws 200/box | 1 | £2.55 | £2.55 |
+| 22x150mm Sawn Treated 3.6m | 2 | £7.56 | £15.12 |
+| 22x150mm Sawn Treated 2.4m | 2 | £5.04 | £10.08 |
+| 18mm OSB3 2440x1220mm | 7 | £17.75 | £124.25 |
+| 11mm OSB3 2440x1220mm | 8 | £11.63 | £93.04 |
+| 25x150mm Shiplap Treated (per m) | 161 | £3.26 | £524.86 |
+| 5x100mm screws 100/box | 3 | £6.32 | £18.96 |
+| 5x80mm screws 200/box | 1 | £7.09 | £7.09 |
+| 4x50mm screws 200/box | 2 | £4.00 | £8.00 |
 | M10x100mm Coach Screws 50/pk | 1 | £18.46 | £18.46 |
+| 47mm Mini Joist Hanger | 14 | £0.81 | £11.34 |
 | 100mm Hex Head Timber Screws | 1 | £15.62 | £15.62 |
-| 47mm Mini Joist Hangers | 14 | £0.81 | £11.34 |
-| 22x150mm Sawn Treated 3.6m (fascia) | 2 | £7.56 | £15.12 |
-| 22x150mm Sawn Treated 2.4m (barge) | 2 | £5.04 | £10.08 |
-| **materialsmarket.com total** | | | **£1,017.83** |
-| **+ VAT (20%)** | | | **£1,221.40** |
+| 3x30mm screws 200/box | 1 | £2.55 | £2.55 |
+| **materialsmarket.com total** | | | **£1,134.08** |
+| **+ VAT (20%)** | | | **£1,360.90** |
 
-*Delivery charges will apply - check materialsmarket.com for delivery to your Scottish postcode.*
+*Delivery charges will apply - check delivery to your Scottish postcode.*
 
 ---
 
-## Items to Source Elsewhere
+## Items to Source Elsewhere (Standard Build)
 
-| Item | Suggested Supplier | Est. Cost inc. VAT |
-|------|-------------------|-------------------|
-| ClassicBond EPDM roofing kit (3m x 3.05m) | Specialist supplier | £164 |
-| Concrete deck blocks x9 + gravel | Local builders merchant | £230 |
-| 50mm SS ring-shank nails 2kg | Screwfix/Toolstation | £26 |
-| 40mm clout nails 1kg | Screwfix/Toolstation | £7 |
-| Framing brackets x10 | Screwfix/Toolstation | £24 |
-| Rafter clips x9 | Screwfix/Toolstation | £18 |
-| Ledge & brace door (762mm) | Door supplier | £65-£110 |
-| Tee hinges, lock, bolts | Screwfix/Toolstation | £30-£40 |
-| End-grain preservative + stain | B&Q/Screwfix | £60-£75 |
-| Eaves vents + wall louvres | Screwfix/Toolstation | £30-£40 |
-| Breathable membrane (~25m²) | Local builders merchant | £25-£30 |
-| **Other suppliers total** | | **~£679-£764** |
+| Item | Ex. VAT | Inc. VAT |
+|------|---------|----------|
+| EPDM membrane 2.4m x 3.8m minimum + adhesive + trims | £160 | £192 |
+| Deck blocks x10, gravel, fabric, ground anchors | £298 | £358 |
+| Nails, clips, brackets, batten screws, tape | £118 | £142 |
+| Gutter + downpipe | £35 | £42 |
+| Eaves vent + wall louvres | £35 | £42 |
+| Breathable membrane (~30m²) | £30 | £36 |
+| Door + hinges, lock, bolts | £110 | £132 |
+| End-grain preservative + stain | £55 | £66 |
+| **Total** | **£841** | **£1009** |

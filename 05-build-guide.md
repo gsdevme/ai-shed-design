@@ -18,6 +18,7 @@ Two people recommended for wall raising and roof sheeting.
 - Socket set or adjustable spanner (for coach screws)
 - Hammer (claw hammer)
 - Chalk line
+- Sliding bevel (for ~11.1° rafter and stud cuts)
 - String line + pegs
 - Shovel / spade
 - Wheelbarrow
@@ -70,17 +71,13 @@ Two people recommended for wall raising and roof sheeting.
 
 ### 1.3 Lay Gravel Base
 
-1. Spread landscape fabric over excavated area
+1. Spread permeable landscape fabric over excavated area
 2. Add 50-75mm of MOT Type 1 or 20mm crushed gravel
 3. Level and compact with hand tamper
 4. Check level with spirit level and long straight edge
-5. Create slight fall (1-2%) away from house/boundary for drainage
+5. Create slight fall (1-2%) away from house for drainage
 
-### 1.4 Lay DPM
-
-1. Roll out DPM (300mu polythene) over gravel
-2. Extend 300mm beyond shed footprint on all sides
-3. Weight edges with stones or spare timber temporarily
+Do not lay a polythene DPM: it would hold run-off under the shed.
 
 ---
 
@@ -89,32 +86,39 @@ Two people recommended for wall raising and roof sheeting.
 ### 2.1 Position Deck Blocks
 
 ```
-    Foundation block layout (9 blocks, 3x3 grid):
+    Foundation block layout (10 blocks, two rows of five):
 
-    ◄──────────── 3200mm ────────────►
+    ◄──────────────── 3200mm ────────────────►
 
-    [B]─────────[B]─────────[B]   ▲
-     │    1600    │    1600   │    │
-     │            │           │    │
-    [B]─────────[B]─────────[B]   1600mm
-     │            │           │    │
-     │            │           │    │
-    [B]─────────[B]─────────[B]   ▼
+    [B]───────[B]───────[B]───────[B]───────[B]   ▲
+     │                                       │    │
+     │      joists span between the rows     │   1600mm
+     │                                       │    │
+    [B]───────[B]───────[B]───────[B]───────[B]   ▼
 
-     ◄── 800 ──► ◄── 800 ──►
+     ◄─ 800 ─►
 
-    [B] = concrete deck block
-    Spacing: 1600mm along length, 800mm across width
+    [B] = concrete deck block, under the long sides of the frame
 ```
 
-1. Mark 9 block positions on the DPM
-2. Place blocks at marked positions
-3. **Level all 9 blocks to each other** - this is the most critical step
+1. Mark 10 block positions; the rear row sits **600mm from the boundary** to the outer
+   face of the frame
+2. Dig out ~300x300x150mm at each position and fill with compacted gravel
+3. Bed the blocks so the surface the frame sits on is **150mm above the lowest surrounding
+   ground**. Measure to the seat, not the block top
+4. **Level all 10 blocks to each other** - this is the most critical step
    - Use a long straight edge (e.g. a 3.6m length of timber) and spirit level
    - Check level in both directions (length and width)
    - Adjust by adding/removing gravel underneath each block
    - Use plastic shims or slate pieces for fine adjustment
    - Tolerance: maximum 3mm deviation across entire grid
+
+### 2.2 Install Ground Anchors
+
+1. Check for underground services first
+2. Install 6 anchors: one near each corner and one mid-way along each long side
+3. Position them so the straps will reach the inside face of the frame
+4. Install to the depth given by the manufacturer
 
 ---
 
@@ -135,11 +139,11 @@ Two people recommended for wall raising and roof sheeting.
 ```
 
 1. Cut 2x long sides to 3200mm (from 3.6m stock - save 400mm offcuts)
-2. Cut 2x short ends to 1506mm (= 1600 - 2×47mm)
+2. Cut 2x short ends to 1506mm (= 1600 - 2×47mm), two per 3.6m length
 3. Assemble rectangle on flat ground:
    - Short ends fit **between** long sides
    - Pre-drill and fix with 2x M10x100mm coach screws per corner
-4. **Check square**: Measure both diagonals (must be equal: 3537mm)
+4. **Check square**: Measure both diagonals (must be equal: ~3578mm)
    - Adjust by pushing diagonally until equal
    - Temporary diagonal brace across frame to hold square
 
@@ -160,12 +164,12 @@ Two people recommended for wall raising and roof sheeting.
    - Starting from one end: 400, 800, 1200, 1600, 2000, 2400, 2800mm
    - = 7 intermediate joist positions
 2. Install joist hangers at each marked position (14 total: 7 per side)
-3. Cut 7 joists to 1506mm length (from 2.4m stock)
-4. Drop joists into hangers, fix with joist hanger nails
-5. Install noggins at mid-span (~800mm from each end):
-   - Cut 47x100mm offcuts to ~353mm (= 400 - 47mm)
+3. Cut 7 joists to 1506mm length (two per 3.6m length)
+4. Drop joists into hangers, fix with 30mm square-twist nails
+5. Install 8 noggins at mid-span (~800mm from each long side):
+   - Cut 47x100mm offcuts to ~353mm (= 400 - 47mm); end bays are shorter, cut to suit
    - Stagger left/right of centre line
-   - Skew-nail or screw through joists into noggin ends
+   - Fix with 2x 80mm screws through joists into noggin ends
 
 ### 3.3 Position Frame on Foundation
 
@@ -174,33 +178,28 @@ Two people recommended for wall raising and roof sheeting.
 3. Check level in all directions
 4. Shim as needed between frame and blocks
 5. Frame should sit securely on blocks without rocking
-6. **Optional**: Fix frame to blocks with galvanised angle brackets
+6. **Strap the frame to all 6 ground anchors** with galvanised straps (required)
+7. Re-check the 150mm clearance and the 600mm distance to the boundary
 
 ### 3.4 Install Floor Deck
 
 ```
     Floor deck layout (18mm OSB3):
 
-    ╔══════════════╤═══════════════════╗
-    ║              │                   ║
-    ║  Sheet 1     │  Sheet 2          ║
-    ║  1220x1600   │  1220x1600        ║
-    ║              │                   ║
-    ╠══════════════╧════╗              ║
-    ║   Sheet 3         ║              ║
-    ║   760x1600        ║              ║
-    ╚═══════════════════╝══════════════╝
+    ╔═══════════════╤═══════════════╤══════════╗
+    ║               │               │          ║
+    ║   Sheet 1     │   Sheet 2     │ Sheet 3  ║
+    ║   1200x1600   │   1200x1600   │ 800x1600 ║
+    ║               │               │          ║
+    ╚═══════════════╧═══════════════╧══════════╝
+                  1200            2400
 ```
 
-1. Lay first sheet from one end, long edge along the 1600mm width
-2. Leave 2-3mm expansion gap at edges
+1. Cut sheets to 1200, 1200 and 800mm wide, so joints land on the joists at 1200 and 2400mm
+2. Save the full-length offcut strips and the 840mm end pieces
 3. **Optional**: Apply PVA wood glue to joist tops
-4. Fix with 50mm screws or ring-shank nails:
-   - 150mm spacing along sheet edges (over joists)
-   - 300mm spacing in field (intermediate joists)
-5. Lay second sheet, butting against first (2-3mm gap)
-6. Cut third sheet to fill remaining area (~760mm wide)
-7. Stagger any sheet joins so they don't fall on the same joist
+4. Lay sheets with a 2-3mm gap between them, centred over the joist
+5. Fix with 50mm screws: 150mm spacing along sheet edges, 300mm in field
 
 ---
 
@@ -210,54 +209,50 @@ Two people recommended for wall raising and roof sheeting.
 
 Build each wall as a flat panel on the floor deck, then stand it up.
 
-**High wall (front, 3200mm x 2146mm) - build first:**
+**Front wall (3200mm x 2280mm) - build first:**
 
 1. Cut sole plate and top plate: 2x 3200mm (from 3.6m stock)
-2. Cut 9 studs to 2052mm (= 2146 - 94mm for two plates)
-3. Lay sole plate and top plate parallel on floor deck, 2052mm apart
-4. Position studs at 400mm centres between plates
+2. Cut 6 regular studs and 2 king studs to 2186mm (= 2280 - 94mm for two plates)
+3. Lay sole plate and top plate parallel on floor deck, 2186mm apart
+4. Position regular studs on the 400mm grid, omitting 1200, 1600 and 2000mm for the door
 5. **Frame door opening** (see 4.2 below)
-6. Fix studs to plates: 2x 90mm screws per connection (through plate into stud end)
+6. Fix studs to plates: 2x 100mm screws per connection (through plate into stud end)
 
-**Low wall (rear, 3200mm x 2046mm):**
-- Same process, studs cut to 1952mm
+**Rear wall (3200mm x 1980mm):**
+- Same process with 9 studs cut to 1886mm and no opening
 
-**Gable end walls (1600mm wide, tapered):**
-- Sole plate: 1506mm (fits between long walls)
-- Top plate: 1506mm, cut at 3.6° angle on top edge
-- Studs graduated heights: 1952, 1977, 2002, 2027, 2052mm
-  (3 intermediate studs between corner studs)
-- Corner studs shared with long walls (add blocking for nailing)
+**Gable end walls (1450mm wide, tapered):**
+- Sole plate: **1450mm** (= 1600 - 2x 75mm; fits between front and rear walls)
+- Top plate: ~1478mm along the slope, ends cut at ~11.1°
+- 5 studs at 98, 400, 800, 1200 and 1502mm from the outer face of the rear wall
+- Centreline lengths: 1890, 1949, 2028, 2106, 2166mm, tops cut at ~11.1°
+- Check against the first rafter before cutting all the studs
 
 ### 4.2 Door Opening Detail
 
 ```
-    Door opening in high wall:
+    ┌───────────────── TOP PLATE ─────────────────┐
+    │   │   │   K│   cripples (147mm)    │K   │   │
+    │   │   │   K├────── HEADER ─────────┤K   │   │
+    │   │   │   K│T                     T│K   │   │
+    │   │   │   K│T   780 x ~1992mm      T│K   │   │
+    │   │   │   K│T      opening        T│K   │   │
+    └── SOLE ─────┘                     └── SOLE ─┘
 
-    ┌──TOP PLATE───────────────────────────────────┐
-    │  │  │  │  │  ║KS│──HEADER──│KS║  │  │  │  │ │
-    │  │  │  │  │  ║  │TS      TS│  ║  │  │  │  │ │
-    │  │  │  │  │  ║  │          │  ║  │  │  │  │ │
-    │  │  │  │  │  ║  │   780mm  │  ║  │  │  │  │ │
-    │  │  │  │  │  ║  │  opening │  ║  │  │  │  │ │
-    │  │  │  │  │  ║  │          │  ║  │  │  │  │ │
-    │  │  │  │  │  ║  │          │  ║  │  │  │  │ │
-    └──SOLE PLATE──────────────────────────────────┘
-
-    KS = King stud (full height, 2052mm)
-    TS = Trimmer stud (door height, ~2000mm)
-    HEADER = Doubled 47x75mm across opening
+    K = King stud (2186mm)    T = Trimmer stud (1945mm)
+    HEADER = 2x 47x75mm, laid flat and stacked (94mm high)
 ```
 
-1. Position 2x king studs at opening edges (full height: 2052mm)
-2. Cut 2x trimmer studs to ~2000mm (door height + header depth)
-3. Fix trimmers to inside face of king studs (screws every 400mm)
-4. Cut header: 2x 47x75mm pieces at 780mm + 94mm (trimmer widths) = 874mm
-   - Nail/screw doubled pieces together
-   - Drop between king studs, resting on trimmer tops
-   - Fix through king studs into header ends (4x 100mm screws each side)
-5. Cut short "cripple" studs between header and top plate if needed
-   - Fill the gap above the header at 400mm spacing
+1. Measure the actual door; these sizes suit a 762x1981mm door
+2. Fix 2x king studs **874mm apart** (inside faces), centred on the wall
+3. Cut 2x trimmer studs to **1945mm** and fix inside the king studs (80mm screws every 400mm)
+4. Cut header: 2x 47x75mm pieces at 874mm, laid flat and stacked
+   - Screw the pieces together
+   - Rest on trimmer tops between the king studs
+   - Fix through king studs into header ends (100mm screws)
+5. Cut 147mm cripples to fit between header and top plate at the grid positions
+6. Leave the sole plate continuous for now; cut it out between the trimmers after the wall is
+   fixed down, to leave a flush threshold
 
 ### 4.3 Raise Walls
 
@@ -266,86 +261,74 @@ Build each wall as a flat panel on the floor deck, then stand it up.
 ```
     Wall raising sequence:
 
-    Step 1: Raise high wall (back), temporary brace
+    Step 1: Raise front wall, temporary braces
     Step 2: Raise gable end 1, connect corner
-    Step 3: Raise low wall, connect corners
+    Step 3: Raise rear wall, connect corners
     Step 4: Raise gable end 2, connect final corners
-    Step 5: Check plumb, adjust, permanent fix
+    Step 5: Check plumb and square, then sheathe (4.4)
 ```
 
-1. **Raise high wall** (or low wall first if it's lighter):
+1. **Raise front wall**:
    - Tip wall up from floor deck
-   - Slide sole plate to edge of floor deck
-   - Nail/screw temporary diagonal prop (spare timber to floor)
+   - Set sole plate flush with the edge of the floor deck
+   - Fix temporary diagonal props (spare timber to floor)
    - Check plumb with spirit level on both faces
-2. **Fix sole plate to floor deck**: 100mm screws every 400mm
+2. **Fix sole plate to floor**: 100mm screws every 400mm, through the deck into the frame
 3. **Raise adjacent gable end wall**:
-   - Connect corner with L-joint (75mm screws every 400mm)
+   - Connect corner with L-joint (80mm screws every 400mm)
    - Temporary brace this wall too
 4. **Repeat** for remaining walls
-5. **Final check**: Plumb all walls, adjust temporary braces, then permanently fix all corners
-6. Remove temporary bracing once all 4 walls are connected and plumb
+5. **Final check**: Plumb all walls, check diagonals, then permanently fix all corners
+6. **Leave ALL temporary bracing in place** until the walls are sheathed
+
+### 4.4 Sheathe Walls (before any roof work)
+
+The OSB makes the walls rigid. Do not load the walls with rafters or remove the bracing until
+it is on.
+
+| Wall | Panels (width) | Height |
+|------|----------------|--------|
+| Front | 1210 + 1210, plus 780mm strip above door | 2398mm |
+| Rear | 1200 + 1200 + 800 | 2098mm |
+| Gable (each) | 400 (rear) + 1200 (front) | Tapered, up to 2398mm |
+
+1. Rip a full-length 400mm strip from the third rear sheet before cutting it to height
+2. Fix 11mm OSB3 vertically to the outside of the frames, with the bottom edge level with the
+   **bottom of the floor frame** (118mm below the top of the deck)
+3. Finish the tops level with the wall plates so they do not obstruct the rafters
+4. Leave 2-3mm gaps between sheets, with joints centred on studs
+5. Fix with 50mm ring-shank nails: 150mm spacing on edges, 300mm in field, and nail along the
+   floor frame as well as the studs and plates
+6. **Only now** remove the temporary bracing
+7. Cover the OSB if rain is expected before the membrane goes on
 
 ---
 
 ## Phase 5: Roof (Day 3-4)
 
-Roof falls toward boundary: HIGH wall (2146mm) at front, LOW wall (2046mm) at rear.
+Roof falls toward the boundary: FRONT wall 2280mm, REAR wall 1980mm, pitch ~11.1°.
 
 ### 5.1 Cut Rafters
 
 ```
-    RAFTER PROFILE (side elevation)
+    RAFTER (mark one, use as template for the other 8 and the 2 fly rafters)
 
-    HIGH WALL                                              LOW WALL
-    (front, 2146mm)                                        (boundary, 2046mm)
+    ◄─ 250 ─►◄────────── 1600mm ──────────►◄─ 150 ─►   (horizontal)
+    ◄──────────────── ~2038mm on slope ──────────────►
 
-              250mm                                     150mm
-             overhang                                   overhang
-               ◄──►                                      ◄──►
-                    ╲                                   ╱
-    High wall ───────╲─────────────────────────────────╱──── Low wall
-    top plate         ╲          3.6° pitch           ╱      top plate
-    2146mm             ╲                             ╱       2046mm
-                        ╲     1612mm rafter span   ╱
-                         ╲ (between bearings)     ╱
-                          ◄──────────────────────►
-                          ◄───── 1600mm shed ────►
-                                  width
-
-
-    RAFTER CUTTING TEMPLATE (mark one, use as template for all 9)
-
-    ◄── 250 ──►◄──────── ~1603mm ───────►◄── 150 ──►
-    ◄───────────────── ~2003mm total ────────────────►
-
-         ╲╔══════════════════════════════════════╗╱
-          ╲║     47x100mm C24 treated rafter     ║╱
-           ╚══════════════════════════════════════╝
-
-    HIGH END                                 LOW END
-    3.6° plumb cut                       3.6° tail cut
-    (6mm offset                          (6mm offset
-     over 100mm                           over 100mm
-     depth)                               depth)
-
-    ┌──────┐  At 3.6° the cuts are almost perfectly square.
-    │      │  Set sliding bevel to 3.6° or mark
-    │ 100  ╲  6mm across the 100mm depth.
-    │  mm  │  Use a speed square for accuracy.
-    └──────┘  Cut one, test fit, then trace onto
-              remaining 8 rafters.
+    Plumb cuts: 20mm offset across the 100mm depth (~11.1°)
+    Birdsmouth at each plate: 75mm level seat, ~15mm heel
 ```
 
-1. Cut 9 rafters from 2.4m stock:
-   - Total length: ~2003mm (250mm + ~1603mm span + 150mm)
-   - Cut 3.6° angle at each end (plumb cut at high end, tail cut at low end)
-   - Offcut per rafter: ~397mm
-2. **Make template**: Cut first rafter perfectly, test fit on walls, then use as template
-3. Mark rafter positions on **both** wall top plates at 400mm centres:
-   - Measure from one gable end: 0, 400, 800, 1200, 1600, 2000, 2400, 2800, 3200mm
-   - Mark with pencil on both high and low top plates
-   - Use a string line across to ensure marks align
+1. Mark the first rafter from 2.4m stock (~2038mm long, plumb cut at both ends)
+2. Hold it in position against both walls and mark the birdsmouths directly from the plates
+3. Cut the birdsmouths (~15mm deep, never more than 25mm) and test fit
+4. **Check the height**: with the rafter in place, measure from the ground at a point 1m from
+   the rear boundary to the top of the rafter. It should be **~2414mm** or less, because the
+   roof adds another ~20mm. The finished limit is 2500mm
+5. Use it as the template for the other 8 rafters. Fly rafters have no birdsmouths
+6. Mark rafter positions on both top plates at 400mm centres, with R1 and R9 flush with
+   the ends of the walls
 
 ### 5.2 Build Ladder Frames (Gable Overhangs)
 
@@ -354,27 +337,24 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 ```
     LADDER FRAME ASSEMBLY (build 2, one per gable end)
 
-    ◄── 125mm ──►│
+    ◄── 125mm ──►│   = 47mm fly rafter + 78mm outrigger
                   │
     fly rafter    │  end rafter (R1 or R9)
     (47x100)      │  (47x100, same as all rafters)
     │             │
     ├──outrigger──┤ ─┐
     │  (47x100    │  │
-    │   block,    │  │  Fix 4-5 outriggers at
-    ├──outrigger──┤  │  ~500mm centres with
-    │   125mm     │  ├  2x 90mm screws each
+    ├──outrigger──┤  │  Fix 5 outriggers at
+    │   block,    │  │  ~500mm centres with
+    ├──outrigger──┤  ├  2x 100mm screws through
+    │   78mm      │  │  each rafter into the
+    ├──outrigger──┤  │  outrigger ends
     │   long)     │  │
-    ├──outrigger──┤  │  Fix fly rafter to
-    │             │  │  outrigger ends with
-    ├──outrigger──┤  │  2x 90mm screws each
-    │             │  │
     ├──outrigger──┤ ─┘
     │             │
-    └─────────────┤
 
     Assemble flat on the floor deck before lifting into position.
-    The fly rafter is the same length as all other rafters (~2003mm).
+    The fly rafter is the same length as all other rafters (~2038mm).
 ```
 
 ### 5.3 Install Rafters
@@ -406,88 +386,53 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 ```
 
 1. Start with R1 ladder frame assembly at one gable end
-2. Rest rafter on both top plates (high wall and low wall)
+2. Rest rafter on both top plates (front wall and rear wall)
 3. Align end rafter flush with outer face of gable wall
-4. Fix to high wall plate: rafter clip or 2x 90mm skew-nailed screws
-5. Fix to low wall plate: same method
-6. **Check**: rafter should sit flat on both plates with even bearing
+4. Fix to front wall plate: one rafter clip, plus one 100mm screw skewed from the other side
+5. Fix to rear wall plate: same method
+6. **Check**: rafter should sit flat on both plates, bearing on the full birdsmouth seat
 7. Install R2 through R8 at marked 400mm positions
 8. **String line check**: after every 3-4 rafters, run a string line along
    the top edges to confirm they form a flat plane
 9. Install R9 with its ladder frame at the other gable end
-10. Final check: all 9 rafters should create a consistent flat surface
+10. Fit 8 noggins (~353mm) between rafters, 1220mm down the slope from the front edge, to
+    support the roof deck joint
+11. Final check: all 9 rafters should create a consistent flat surface
 
-```
-    RAFTER FIXING DETAIL (using rafter clips)
-
-    ┌──────────────────┐
-    │   47x100 rafter  │   Fix one clip each side
-    │                  │   at both bearing points
-    ╧══════════════════╧   (high wall + low wall)
-           ┌──┐
-           │▓▓│ clip        18 clips total
-           └──┘             (9 rafters x 2 bearings)
-    ═══════════════════ top plate
-
-    3x 30mm galv nails into plate per clip
-    3x 30mm galv nails into rafter per clip
-```
+Use 18 clips in total (9 rafters x 2 bearings), with 30mm galvanised square-twist nails in
+every hole. These hold the roof down in wind.
 
 ### 5.4 Fascia & Barge Boards
 
-```
-    FASCIA INSTALLATION ORDER
-
-         ┌─── 2. Barge boards (22x150mm, ~2003mm each) ──┐
-         │                                                │
-    ┌────┴────────────────────────────────────────────────┴────┐
-    │ 1. HIGH fascia (22x150mm, ~3450mm)                      │
-    │    Fixed to rafter ends at high (front) eaves           │
-    │    2x 50mm galv nails per rafter position               │
-    │                                                         │
-    │                  R O O F                                 │
-    │                                                         │
-    │ 3. LOW fascia (22x150mm, ~3450mm)                       │
-    │    Fixed to rafter ends at low (boundary) eaves         │
-    │    This fascia carries the gutter                       │
-    └─────────────────────────────────────────────────────────┘
-```
-
-1. Cut 2x fascia boards (22x150mm) to ~3450mm (3200mm + 2x 125mm gable overhangs)
-   - Cut from 3.6m stock (150mm offcut each)
-2. Fix high fascia to rafter ends first: 2x 50mm galv nails per rafter
-3. Fix low fascia the same way
-4. Cut 2x barge boards (22x150mm) to ~2003mm each
-5. Fix barge boards to outer face of fly rafters: 50mm galv nails at 300mm centres
-6. Check all fascia/barge joints are tight at corners
+1. Cut 2x fascia boards (22x150mm) to ~3450mm from 3.6m stock
+2. Fix front and rear fascias to rafter ends: 2x 50mm galv nails per rafter, top edge 18mm
+   above the rafters so it finishes level with the deck
+3. Cut 2x barge boards (22x150mm) to ~2085mm, covering the fascia ends
+4. Fix barge boards to outer face of fly rafters: 50mm galv nails at 300mm centres
+5. Check all fascia/barge joints are tight at corners
 
 ### 5.5 Roof Deck
 
 ```
-    ROOF DECK LAYOUT (18mm OSB3, view from above)
+    ROOF DECK LAYOUT (18mm OSB3, long edges across the rafters, 4 sheets)
 
-    ◄──────────────────── 3450mm ─────────────────────────────►
-
-    ┌──────────────┬──────────────┬───────────────────┐ ─┐
-    │              │              │                    │  │
-    │   Sheet 1    │   Sheet 2    │    Sheet 3         │  │ ~2003mm
-    │  2003x1220   │  2003x1220   │   2003x1010       │  │ (on slope)
-    │              │              │   (ripped)         │  │
-    │              │              │                    │  │
-    └──────────────┴──────────────┴───────────────────┘ ─┘
-
-    ◄── 1220mm ───►◄── 1220mm ───►◄── 1010mm ────►
+    ◄──────────────────── 3450mm ─────────────────────►
+    ┌────────────────────────────────┬──────────────────┐ ─┐ HIGH (front)
+    │  A: 2125 x 1220                │ B: 1325 x 1220   │  │
+    │                                │                  │  │ ~2038mm
+    ├───────────────────┬────────────┴──────────────────┤  │ on slope
+    │  C: 1325 x ~815   │ D: 2125 x ~815                │  │
+    └───────────────────┴───────────────────────────────┘ ─┘ LOW (rear)
+                        ▲            ▲
+                   joint over R4   joint over R6
 ```
 
-1. Cut all 3 sheets to ~2003mm length (from 2440mm stock, ~437mm offcuts)
-2. Rip Sheet 3 to ~1010mm width
-3. Lay Sheet 1 at one gable end, long edge running from high to low eaves
-4. Leave 2-3mm expansion gap from barge board and fascia
-5. Fix with 40-50mm ring-shank nails: 150mm on edges, 300mm in field
-6. Lay Sheet 2 with 2-3mm gap from Sheet 1
-7. Lay Sheet 3 (ripped piece) with 2-3mm gap
-8. Stagger joints by half a rafter bay where possible
-9. **CRITICAL**: Cover with roofing material same day - OSB swells if wet
+1. Cut one piece from each of the 4 sheets; check sizes against the actual roof first
+2. Lay A and B along the front edge, with their joint over the rafter at 2000mm
+3. Lay C and D below, with their joint over the rafter at 1200mm
+4. Leave 2-3mm gaps between sheets; the row joint sits on the noggins
+5. Fix with 50mm screws: 150mm on edges, 300mm in field
+6. **CRITICAL**: Cover with roofing material same day - OSB swells if wet
 
 ### 5.6 EPDM Roofing
 
@@ -512,7 +457,7 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
     │  ◄── 150mm overhang all round ──────────►  │
     └────────────────────────────────────────────┘
 
-    Order size: ~2300mm x 3750mm (deck + 150mm edge wrap)
+    Order size: 2.4m x 3.8m minimum (deck + 150mm edge wrap)
     No joints needed at this roof size = best waterproofing.
 ```
 
@@ -526,19 +471,20 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 8. Seal all edges and termination bar with EPDM sealant
 9. Check: press all surfaces to ensure full adhesion, no air pockets
 
+### 5.7 Gutter
+
+1. Fix 75mm half-round gutter to the rear fascia, brackets at 600-900mm centres
+2. Fall at least 3mm per metre toward the downpipe
+3. Drain to a water butt or soakaway, away from the foundation and the boundary
+
 ---
 
-## Phase 6: Wall Sheathing, Membrane & Cladding (Day 4-5)
+## Phase 6: Membrane & Cladding (Day 4-5)
 
-### 6.1 Install OSB Sheathing
+### 6.1 Prepare
 
-1. Fix 11mm OSB3 sheets to exterior face of all wall frames
-2. Start at one corner, work around the building
-3. Sheets can be oriented vertically or horizontally - whichever gives least waste
-4. Leave 2-3mm expansion gap between sheets
-5. Fix with 50mm ring-shank nails: 150mm spacing on edges, 300mm in field
-6. Cut around door opening
-7. **This transforms the walls into rigid shear panels - no diagonal bracing needed**
+1. Check the OSB sheathing (fitted in 4.4) is dry and all edges are nailed
+2. Cut the sole plate out of the door opening if not already done
 
 ### 6.2 Install Breathable Membrane
 
@@ -552,57 +498,49 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 
 ### 6.3 Install Counter Battens
 
-1. Cut 4.8m battens in half to give 2x ~2.4m lengths each
-2. Fix 19x38mm vertical battens over membrane at each stud position (400mm centres)
-3. Use 45mm screws through batten → membrane → OSB → into stud
-4. Leave open at top and bottom for air circulation through cavity
+1. Cut 4.8m battens in half, then trim to wall height
+2. Fix 19x38mm vertical battens over membrane at each stud position (27 battens, plus
+   offcuts above the door)
+3. Use **70mm exterior screws** through batten → membrane → OSB → into stud
+4. Leave open at top and bottom for air circulation; fit insect mesh at the bottom
 5. Check battens are plumb with spirit level
 
 ### 6.4 Install Shiplap Cladding
 
 ```
-    Shiplap installation (side view):
-
-    ┌─── Top plate ───────────────────────┐
-    │                                      │
-    │  Work downward from top:             │
+    ┌─── roof ─────────────────────────────┐
     │  ═══════════════════════════  ← Last │
     │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════         │
-    │  ═══════════════════════════  ← 1st  │
-    │  25mm gap above ground ↕            │
-    └─── Sole plate ──────────────────────┘
-
-    Actually: work UPWARD from bottom
-    (tongue up, groove down)
+    │  ═══════════════════════════         │   work UPWARD
+    │  ═══════════════════════════         │   (tongue up,
+    │  ═══════════════════════════  ← 1st  │    groove down)
+    └─── bottom of floor frame ────────────┘
+              150mm open gap
+    ─────────────── ground ─────────────────
 ```
 
 1. **Start at bottom** of each wall
 2. First board: groove edge down, tongue edge up
-3. Leave 25mm gap between bottom of first board and ground level
+3. Set the bottom of the first board level with the **bottom of the floor frame**, ~150mm above
+   ground. Do not go lower: the gap ventilates the floor
 4. Level first board carefully - all subsequent boards follow this line
 5. Fix with 50mm stainless nails: 1 nail per counter batten (every 400mm)
 6. Each subsequent board: slot groove over tongue of board below
 7. **Cut around door opening**: Mark and cut boards to fit either side
-8. Continue to top plate level
+8. Continue to the roof, leaving a 10-15mm ventilation gap at the top
 9. Top board: may need ripping (cutting lengthwise) to fit
 
-### 6.3 Corner Trim
+### 6.5 Corner Trim
 
-1. Cut 47x50mm corner trim to wall height
+1. Cut 47x50mm corner trim to cladding height
 2. Fix over butt joints at each external corner
 3. Use 50mm stainless nails every 400mm
 
-### 6.4 Door Frame Trim
+### 6.6 Door Frame Trim
 
-1. Install door lining inside opening (if using a pre-hung door)
-2. Or fix door directly to trimmer studs with tee hinges
-3. Add architrave trim around outside of door for weather seal
+1. Hang the door directly on the trimmer studs with tee hinges. The 780mm opening has no room
+   for a separate lining; widen it if using a pre-hung door
+2. Add stops inside the opening and architrave trim outside for weather seal
 
 ---
 
@@ -610,7 +548,7 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 
 ### 7.1 Hang Door
 
-1. Position door in opening with even gaps (~3mm each side)
+1. Position door in opening with even gaps (~9mm each side)
 2. Mark hinge positions: 150mm from top, 150mm from bottom, 1 centre
 3. Fix 3x tee hinges to door face, then screw to trimmer stud
 4. Check swing: door should open and close freely
@@ -619,8 +557,8 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 
 ### 7.2 Install Ventilation
 
-1. **Eaves vent**: Fix vent comb strip along high eaves behind fascia
-2. **Wall vents**: Cut 150x100mm openings in low wall (near floor level)
+1. **Eaves vent**: Fix vent comb strip along the front eaves behind the fascia
+2. **Wall vents**: Cut 150x100mm openings in rear wall (near floor level, between studs)
    - Position 2-3 vents evenly spaced
    - Insert louvered vent grilles
    - Seal edges with silicone
@@ -641,8 +579,10 @@ Before installing rafters, build the 2 ladder frames for the gable overhangs.
 Use these checkpoints throughout the build:
 
 ### After Foundation (Phase 2)
-- [ ] All 9 blocks level to each other (max 3mm deviation)
-- [ ] DPM intact under blocks
+- [ ] All 10 blocks level to each other (max 3mm deviation)
+- [ ] Block seats 150mm above the lowest surrounding ground
+- [ ] Rear frame line 600mm from the boundary
+- [ ] 6 ground anchors installed
 - [ ] Gravel compacted and level
 
 ### After Floor Frame (Phase 3)
@@ -650,31 +590,33 @@ Use these checkpoints throughout the build:
 - [ ] Frame is level in all directions
 - [ ] All joists secure in hangers
 - [ ] Noggins installed at mid-span
+- [ ] Frame strapped to all 6 ground anchors
 - [ ] Floor deck fixed with correct nail spacing
 - [ ] 2-3mm expansion gaps around sheets
 
 ### After Walls (Phase 4)
 - [ ] All walls plumb (spirit level on both faces)
 - [ ] Corners square and securely fixed
-- [ ] Door opening correct width (780mm)
-- [ ] OSB sheathing installed on all 4 walls
+- [ ] Door opening correct size (780mm x ~1992mm)
+- [ ] OSB sheathing nailed to all 4 walls and the floor frame
 - [ ] Sole plates fixed to floor every 400mm
+- [ ] Temporary bracing removed only after sheathing
 
 ### After Roof (Phase 5)
-- [ ] All rafters at consistent spacing and angle
+- [ ] All rafters at consistent spacing and angle, clipped at both ends
+- [ ] **Finished roof 1m from the rear boundary is below 2500mm** (design ~2434mm)
 - [ ] Roof deck creates flat plane (no humps or dips)
 - [ ] Roofing material fully sealed at all edges
 - [ ] Fascia boards secure and level
 - [ ] Water will drain to intended side
 
-### After Sheathing, Membrane & Cladding (Phase 6)
-- [ ] OSB sheathing fixed to all walls with correct nail spacing
+### After Membrane & Cladding (Phase 6)
 - [ ] Breathable membrane lapped correctly (bottom to top) and taped
 - [ ] Counter battens plumb and fixed into studs
 - [ ] First cladding board level on each wall
 - [ ] All boards tight in tongue/groove
 - [ ] Stainless fixings used throughout
-- [ ] 25mm gap at bottom of cladding
+- [ ] Cladding stops at bottom of floor frame, ~150mm above ground
 - [ ] Corner trim covers all butt joints
 - [ ] No gaps where rain could penetrate
 
@@ -693,10 +635,10 @@ Use these checkpoints throughout the build:
 | Task | Frequency |
 |------|-----------|
 | Check roof covering for damage/lifting | Every 6 months |
-| Clear gutters (if installed) | Every 6 months |
+| Clear gutters | Every 6 months |
 | Check cladding for splits, loose boards | Annually |
 | Re-stain/treat external cladding | Every 3-5 years |
-| Check foundation level (any settlement?) | Annually |
+| Check foundation level and anchor straps | Annually |
 | Oil door hinges and lock | Annually |
 | Check ventilation grilles are clear | Annually |
 | Inspect underfloor (damp, pests?) | Annually |

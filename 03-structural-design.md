@@ -30,18 +30,19 @@ All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
     ╚══════════════════════════════════════╝  ▼
 ```
 
-- **Long sides**: 2x 3200mm lengths (cut from 3.6m stock, 400mm offcuts for noggins)
-- **Short ends**: 2x 1506mm lengths (cut from 1.8m or 2.4m stock)
-  - Width = 1600mm - (2 x 47mm) = 1506mm (joists sit between long sides)
+- **Long sides**: 2x 3200mm lengths (cut from 3.6m stock, 400mm offcuts)
+- **Short ends**: 2x 1506mm lengths (two per 3.6m length)
+  - Width = 1600mm - (2 x 47mm) = 1506mm (short ends sit between long sides)
 - **Corner joints**: Butt joint with 2x M10x100mm coach screws per corner
   OR 4x 100mm structural screws per corner
+- **Support**: Blocks under both long sides at 800mm centres (see [02-foundations.md](02-foundations.md))
 
 ### Internal Joists (47x100mm C24 Treated)
 
 - **Direction**: Across the 1600mm width (shorter span)
 - **Spacing**: 400mm centres (o.c.)
 - **Count**: 3200mm ÷ 400mm = 8 spaces → **7 intermediate joists** (plus 2 perimeter = 9 total)
-- **Length**: 1506mm each (cut from 1.8m stock → 294mm offcut each)
+- **Length**: 1506mm each (cut two per 3.6m length; two will NOT fit in a 3.0m length)
 - **Span**: 1506mm - well within safe span for 47x100mm C24 (~2400mm max for light loads)
 
 ```
@@ -57,10 +58,10 @@ All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
 
 ### Noggins (Blocking)
 
-- **Row**: Single central row at mid-span (~800mm from each end)
-- **Material**: 47x100mm offcuts (~350mm each)
-- **Installation**: Stagger left/right of centre line for easier nailing
-- **Fixing**: 2x 90mm ring-shank nails or 75mm screws each end, skew-nailed
+- **Row**: Single central row at mid-span (~800mm from each long side), 8 noggins
+- **Material**: 47x100mm offcuts (~353mm between joists; end bays are shorter, cut to suit)
+- **Installation**: Stagger left/right of centre line for easier fixing
+- **Fixing**: 2x 80mm screws each end
 
 ### Joist-to-Frame Connection
 
@@ -72,10 +73,10 @@ All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
 ### Floor Deck
 
 - **Material**: 18mm OSB3 structural board (2440x1220mm sheets)
-- **Sheets needed**: 3 sheets (2 full + 1 cut to fill)
-- **Layout**: Sheets perpendicular to joists, stagger joints
-- **Fixing**: 50mm ring-shank nails or 40mm screws, 150mm spacing on edges, 300mm in field
-- **Expansion gap**: 2-3mm between sheets and at perimeter walls
+- **Sheets needed**: 3 sheets, cut to 1200, 1200 and 800mm wide x 1600mm long
+- **Layout**: Joints at 1200mm and 2400mm, so both edges land on the centre of a joist
+- **Fixing**: 50mm screws, 150mm spacing on edges, 300mm in field
+- **Expansion gap**: 2-3mm between sheets
 - **Optional**: Apply PVA glue to joist tops before fixing deck for added rigidity
 
 ---
@@ -84,96 +85,95 @@ All structural timber: **C16/C24 grade, pressure-treated (tanalised)**.
 
 ### Wall Heights
 
-| Wall | Height (floor deck to top of top plate) | Stud Length (minus plates) | Internal Headroom |
-|------|----------------------------------------|---------------------------|-------------------|
-| **High wall** (away from boundary) | 2146mm | 2052mm | 2052mm (6'9") |
-| **Low wall** (boundary side) | 2046mm | 1952mm | 1952mm (6'5") |
-| **Gable ends** (1600mm walls) | 2046-2146mm (tapered) | Variable | Variable |
+| Wall | Height (floor deck to top of top plate) | Stud Length (minus plates) |
+|------|----------------------------------------|---------------------------|
+| **Front wall** (garden side, door) | 2280mm | 2186mm |
+| **Rear wall** (boundary side) | 1980mm | 1886mm |
+| **Gable ends** | Tapered to suit rafter underside | 1890-2166mm |
 
-Stud length = Wall height - (2 x 47mm plates) = height - 94mm
+Stud length = Wall height - (2 x 47mm plates) = height - 94mm. Clear height is about 1980mm
+under the rafters at the rear wall and 2280mm at the front.
 
-> These wall heights are constrained by the 2500mm Scottish PD height limit.
-> See [01-planning-regulations.md](01-planning-regulations.md) for the full
-> ground-to-highest-point calculation.
+> The rear of the shed is constrained by the 2500mm limit within 1m of the boundary.
+> See [01-planning-regulations.md](01-planning-regulations.md) for the calculation.
 
 ### Wall Framing (47x75mm C24 Treated)
 
 **Stud spacing: 400mm centres** on all walls.
 
-#### High Wall (3200mm long, 2146mm high)
+#### Front Wall (3200mm long, 2280mm high)
+
+- **Studs**: 400mm grid. The door replaces the studs at 1200, 1600 and 2000mm, leaving
+  6 regular studs plus 2 king studs, all 2186mm (cut from 2.4m stock)
+- **Plates**: 2x 3200mm (cut from 3.6m stock)
+
+#### Rear Wall (3200mm long, 1980mm high)
 
 ```
     ◄──────────────── 3200mm ────────────────►
 
     ┌─TOP PLATE (47x75mm)────────────────────┐  ▲
-    │  │  │  │  │  │  │  │  │                │  │
-    │  │  │  │  │  │  │  │  │   9 studs      │  2146mm
-    │  │  │  │  │  │  │  │  │   @ 400mm c/c  │  │
-    │  │  │  │  │  │  │  │  │                │  │
+    │    │    │    │    │    │    │    │     │  │
+    │    │    │    │    │    │    │    │     │  1980mm
+    │    │    │    9 studs @ 400mm c/c │     │  │
+    │    │    │    │    │    │    │    │     │  │
     └─SOLE PLATE (47x75mm)───────────────────┘  ▼
 ```
 
-- **Studs**: 9 studs at 400mm centres (including corners)
-- **Stud length**: 2052mm (cut from 2.4m stock → 348mm offcut)
+- **Studs**: 9 at 400mm centres, 1886mm (cut from 2.4m stock)
 - **Plates**: 2x 3200mm (cut from 3.6m stock)
 
-#### Low Wall (3200mm long, 2046mm high)
-
-- Same layout as high wall
-- **Stud length**: 1952mm (cut from 2.4m stock → 448mm offcut)
-- **Studs**: 9 at 400mm centres
-
-#### Gable End Walls (1600mm wide, tapered 2046-2146mm)
+#### Gable End Walls (fit between the front and rear walls)
 
 ```
-                  2146mm
-                 ╱│
-               ╱  │
-    Roof     ╱    │
-    slope  ╱      │
-         ╱  top   │
-       ╱  plate   │
-     ╱   (angled) │
-    │─────────────│  2046mm
-    │  │  │  │  │ │
-    │  │  │  │  │ │  5 studs (inc. shared corners)
-    │  │  │  │  │ │  = 3 intermediate studs per gable
-    │  │  │  │  │ │
-    └─────────────┘
-    ◄── 1600mm ──►
+                          ┌─ front wall
+      sloping top plate ╱ │
+                     ╱  │ │
+                  ╱  │  │ │
+     rear ─┐   ╱  │  │  │ │
+     wall  │╱  │  │  │  │ │
+           │   │  │  │  │ │   5 studs per gable
+           └──────────────┘
+           ◄─── 1450mm ───►
 ```
 
-- **Studs**: 5 per gable (including corner studs shared with long walls)
-- **3 intermediate studs** per gable, cut to graduated heights
-- **Top plate**: Cut at roof pitch angle (~3.6°)
-- **Stud heights** (from boundary side): 1952mm, 1977mm, 2002mm, 2027mm, 2052mm
-  (increasing by 25mm per 400mm = 100mm rise over 1600mm)
+- **Sole plate**: 1450mm = 1600mm - (2 x 75mm wall thickness)
+- **Top plate**: ~1478mm along the slope, ends cut at ~11.1°
+- **5 studs per gable**: one at each end and three on the 400mm grid
 
-### Door Opening (762-768mm door)
+| Stud centre from outer face of rear wall | 98mm | 400mm | 800mm | 1200mm | 1502mm |
+|------------------------------------------|------|-------|-------|--------|--------|
+| Length at stud centreline | 1890mm | 1949mm | 2028mm | 2106mm | 2166mm |
 
-Position the door in the **high wall** (2146mm / front wall, away from boundary).
+Cut the tops at ~11.1°. The gable top plate must line up with the underside of the end
+rafter, so check these lengths against the first rafter before cutting them all.
+
+### Door Opening (762x1981mm door)
+
+The door is **centred in the front wall**, leaving a full-sheet sheathing panel each side.
 
 ```
-    ◄──── variable ────►◄── 780mm ──►
-    ┌──────────────────┬──HEADER──┬──────────┐
-    │  │  │  │  │  K   │ T     T │  K  │  │  │
-    │  │  │  │  │  I   │ R     R │  I  │  │  │
-    │  │  │  │  │  N   │ I     I │  N  │  │  │
-    │  │  │  │  │  G   │ M     M │  G  │  │  │
-    │  │  │  │  │      │ M     M │     │  │  │
-    │  │  │  │  │  S   │ E     E │  S  │  │  │
-    │  │  │  │  │  T   │ R     R │  T  │  │  │
-    │  │  │  │  │  U   │        │  U  │  │  │
-    │  │  │  │  │  D   │  DOOR  │  D  │  │  │
-    └──────────────────┴─────────┴──────────┘
+    ┌───────────────── TOP PLATE ─────────────────┐
+    │   │   │   K│   cripples (147mm)    │K   │   │
+    │   │   │   K├────── HEADER ─────────┤K   │   │
+    │   │   │   K│T                     T│K   │   │
+    │   │   │   K│T                     T│K   │   │
+    │   │   │   K│T   780 x ~1992mm      T│K   │   │
+    │   │   │   K│T      opening        T│K   │   │
+    └── SOLE ─────┘                     └── SOLE ─┘
+        1210mm    ◄────── 780mm ───────►   1210mm
 ```
 
-- **Opening width**: 780mm (door 762mm + 9mm clearance per side)
-- **King studs**: 2x full-height studs flanking the opening (2052mm)
-- **Trimmer studs**: 2x shorter studs supporting the header (~2000mm for a 1981mm door)
-- **Header**: Doubled 47x75mm (creating 47x150mm beam) across 780mm span
-  - Or single 47x100mm laid flat
-- **Door height**: ~1981mm (6'6") standard, or 2032mm (6'8")
+- **Opening**: 780mm wide (762mm door + 9mm each side) x ~1992mm high above the floor deck
+- **King studs**: 2x full-height (2186mm), **874mm apart** (780mm + 2 trimmers)
+- **Trimmer studs**: 2x **1945mm**, standing on the sole plate inside the king studs
+- **Header**: 2x 47x75mm, 874mm long, **laid flat and stacked** (94mm high x 75mm deep, so it
+  stays flush with the wall)
+- **Cripples**: 147mm above the header, at the 400mm grid positions
+- **Sole plate**: Cut out between the trimmers once the wall is fixed down
+- **Check**: 47 + 1945 + 94 + 147 + 47 = 2280mm wall height
+
+Measure the actual door before cutting the trimmers.
 
 ### Corner Detail
 
@@ -196,7 +196,7 @@ Use **L-corner** construction at each corner:
 
 - One full stud from Wall A, one from Wall B, fixed together in an L
 - Provides nailing surface for both exterior cladding and interior lining
-- Fix with 75mm screws every 400mm along the L-joint
+- Fix with 80mm screws every 400mm along the L-joint
 
 ### OSB Sheathing (Racking Resistance)
 
@@ -214,19 +214,35 @@ Use **L-corner** construction at each corner:
     └───────────────────────────┘
 ```
 
-- **All 4 walls sheathed** with 11mm OSB3 (2440x1220mm sheets)
+- **All 4 walls sheathed** with 11mm OSB3 (2440x1220mm sheets), vertical
+- **Fit before the roof goes on**: until then the walls rely on temporary bracing
+- Run sheets down over the **118mm floor frame and deck edge** and nail into both. This ties
+  the walls to the floor
 - Fix with 50mm ring-shank nails: 150mm spacing on edges, 300mm in field
 - Leave 2-3mm expansion gap between sheets
-- **Sheets needed**: ~7 sheets (see wall areas in Cladding section)
-- Far superior racking resistance compared to diagonal bracing
 - Also acts as wind/draught barrier before membrane is applied
+
+| Wall | Panels (width) | Height | Joints land on |
+|------|----------------|--------|----------------|
+| Front | 1210 + 1210, plus 780mm strip above door | 2398mm | Panel edges end at the opening |
+| Rear | 1200 + 1200 + 800 | 2098mm | Studs at 1200 and 2400mm |
+| Gable (each) | 400 (rear) + 1200 (front) | Tapered, up to 2398mm | Stud at 400mm |
+
+**Sheets needed: 8.** Front 2, rear 3, gables 2, and one for the second 400mm gable strip and
+the strip above the door. The first 400mm strip comes from the third rear sheet.
 
 ### Wall-to-Floor Connection
 
-- Sole plates fixed to floor deck with **100mm screws every 400mm**
-- First wall erected and temporarily braced with diagonal props
-- Adjacent walls connected at corners before removing temporary bracing
-- Check plumb with spirit level before final tightening
+- Sole plates fixed through the deck into the frame with **100mm screws every 400mm**
+- Each wall held with diagonal props as it is raised
+- Adjacent walls connected at corners and checked for plumb
+- **Temporary bracing stays until all four walls are sheathed**
+
+### Hold-Down to Ground
+
+- 6 ground anchors with galvanised straps screwed to the floor frame: one near each corner
+  and one mid-way along each long side
+- Not needed with ground screws, provided the frame is bolted to the screw brackets
 
 ---
 
@@ -234,29 +250,29 @@ Use **L-corner** construction at each corner:
 
 ### Fall Direction
 
-**Fall toward boundary** (chosen for this build):
-- High wall (2146mm) at **front** (away from boundary, door/access side)
-- Low wall (2046mm) at **rear** (boundary side)
-- Roof slopes down from front toward boundary
-- Better internal headroom at the entrance
-- Required by planning height constraint (2500mm max within 600mm of boundary)
-- Install gutter on low eaves (boundary side) to collect and redirect water
-- Downpipe(s) at one or both gable ends, draining to soakaway or water butt
+**Fall toward rear boundary**:
+- Front wall (2280mm) is on the garden side, with the door
+- Rear wall (1980mm) is on the boundary side
+- Keeps the lowest part of the shed inside the 1m strip where the 2500mm limit applies
+- Better headroom at the entrance
+- Install gutter on the rear eaves to collect and redirect water
+- Downpipe at one or both gable ends, draining to soakaway or water butt
 
 ### Roof Geometry
 
 | Parameter | Value |
 |-----------|-------|
-| Shed width (rafter span direction) | 1600mm |
-| Rise (high wall − low wall) | 100mm |
-| Pitch angle | 3.6° |
-| Rafter span between bearings | ~1603mm |
-| Front overhang (high side) | 250mm |
-| Rear overhang (low/boundary side) | 150mm |
+| Rise (front wall − rear wall) | 300mm |
+| Horizontal run between bearing points | 1525mm |
+| Pitch angle | ~11.1° |
+| Front overhang (horizontal) | 250mm |
+| Rear overhang (horizontal) | 150mm |
 | Gable overhang (each end) | 125mm |
-| **Total rafter cut length** | **~2003mm** |
-| Roof width on slope (fascia to fascia) | ~2003mm |
-| Roof length (barge to barge) | 3450mm |
+| **Rafter length on slope** | **~2038mm** (allow ~2060mm of stock for the angled cuts) |
+| Roof length (outside fly rafters) | 3450mm |
+
+The run is 1525mm, not 1600mm, because each rafter bears on the inner edge of the rear plate
+and the outer edge of the front plate.
 
 ### Roof Plan View
 
@@ -274,7 +290,7 @@ Use **L-corner** construction at each corner:
     ╠═══╪═════╪═════╪═════╪═════╪═════╪═════╪═════╪═════╪══════╣─┤ ← HIGH
     ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │   WALL
     ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │   (front,
-    ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │   2146mm)
+    ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │   2280mm)
     ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │ 1600mm
     ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │ shed
     ║   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      ║ │ width
@@ -282,134 +298,87 @@ Use **L-corner** construction at each corner:
     ╠═══╪═════╪═════╪═════╪═════╪═════╪═════╪═════╪═════╪══════╣─┤ ← LOW
     │   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      │ │   WALL
     │   ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊     ┊      │ │   (boundary,
-    │   R1    R2    R3    R4    R5    R6    R7    R8    R9        │ │   2046mm)
+    │   R1    R2    R3    R4    R5    R6    R7    R8    R9        │ │   1980mm)
     └─barge board───────────────────────────────────barge board──┘─┘ 150mm rear
                                                                       overhang
     ┊  Rafters (47x100mm C24), 9 total at 400mm centres
     ═  Wall top plates (structure below roof plane)
     │  Fascia boards (22x150mm) at high and low eaves
-    R1 and R9 sit flush with outer face of gable walls
-    125mm gable overhangs formed by ladder frames (see 3.8)
+    R1 and R9 sit flush with outer face of gable wall frames
+    125mm gable overhangs formed by ladder frames (see Gable Overhang Detail)
 ```
 
 ### Cross-Section Through Shed
 
 ```
-    CROSS-SECTION (viewed from left gable end)
+    CROSS-SECTION (not to scale)
 
-    HIGH WALL (front, 2146mm)                       LOW WALL (boundary, 2046mm)
+    FRONT                                              REAR (boundary side)
 
-                    EPDM rubber membrane on 18mm OSB3
-                  ╱─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ╲
-                ╱     47x100mm rafter        3.6°            ╲
-              ╱                                                ╲
-    ┌───────╱────────────────────────────────────────────────────╲───────┐
-    │FASCIA╱                                                      ╲FASCIA│
-    │22x150╱  ▽ bearing                             bearing ▽      ╲22x150│
-    └──┬──╱────╗                                        ╔───────────╲──┴──┘
-       │ ╱     ║ top plate                    top plate ║            │
-       │╱      ╠════════════════════════════════════════╣            │
-       │       ║                                        ║            │
-       │       ║         S H E D   I N T E R I O R      ║            │
-       │       ║                                        ║            │
-       │       ║       47x75mm studs @ 400mm c/c        ║            │
-  2146 │       ║                                        ║            │ 2046
-  mm   │       ║                                        ║            │ mm
-       │       ║                                        ║            │
-       │       ║                                        ║            │
-       │       ╠═══════════ 18mm OSB3 floor ════════════╣            │
-       │       ║      47x100mm joists @ 400 c/c        ║            │
-       │       ╚════════════════════════════════════════╝            │
-       │            ▓▓▓          ▓▓▓          ▓▓▓                   │
-       │          blocks       blocks       blocks     ~100mm       │
-    ───┴──────────────────── GROUND LEVEL ──────────────────────────┴───
+    ╲▔▔─── EPDM on 18mm OSB3
+     fascia ▔▔───___  47x100mm rafter, ~11.1°
+       ┌──┐         ▔▔───___
+       │▓▓│ top plate       ▔▔───___
+       │  │                         ▔▔┌──┐───___
+       │  │                           │▓▓│      ▔▔ fascia + gutter
+       │  │      SHED INTERIOR        │  │
+  2280 │  │      1450mm clear         │  │ 1980
+  mm   │  │                           │  │ mm
+       │  │                           │  │
+       ├──┴───── 18mm OSB3 floor ─────┴──┤
+       │      47x100mm joists @ 400      │
+       └─────────────────────────────────┘
+        ▓▓▓                           ▓▓▓     150mm clearance
+    ─────────────────── GROUND ──────────────────────────────
 
-             ◄──►                                          ◄──►
-             250mm         ◄──── 1600mm ────►              150mm
-             front                                         rear
-             overhang                                      overhang
+    ◄250►◄─────────── 1600mm ───────────►◄150►
 ```
 
 ### Rafter Design (47x100mm C24 Treated)
 
 - **Spacing**: 400mm centres (aligns with wall studs below)
 - **Count**: 3200mm ÷ 400mm + 1 = **9 rafters**
-- **Cut from**: 2.4m stock (~397mm offcut per rafter)
+- **Cut from**: 2.4m stock (~340mm offcut per rafter)
+- **Plus 2 fly rafters**, same length, for the gable overhangs: 11 lengths in total
 
 #### Rafter Cutting Template
 
 ```
-    RAFTER TEMPLATE (47x100mm C24 Treated)
-    Cut one perfect rafter, test-fit, then use as template for all 9.
+    Cut one rafter, test-fit, then use it as the template for the rest.
 
-    ◄── 250mm ──►◄─────── ~1603mm between bearings ──────►◄── 150mm ──►
-    ◄──────────────────────── ~2003mm total ──────────────────────────────►
+    ◄─ 250 ─►◄────────── 1600mm ──────────►◄─ 150 ─►   (horizontal)
+    ◄──────────────── ~2038mm on slope ──────────────►
 
-    PLUMB CUT                                                    TAIL CUT
-    (3.6° from                                                   (3.6° from
-     vertical)                                                    vertical)
-          ╲  ╔══════════════════════════════════════════════╗  ╱
-           ╲ ║                                              ║ ╱
-            ╲║         47 x 100mm C24 treated rafter        ║╱
-             ╚══════════════════════════════════════════════╝
-
-    HIGH END ◄──────────────────────────────────────────► LOW END
-    (front wall)                                      (boundary wall)
-
-    Setting out the 3.6° angle:
-    - Mark 6mm offset across the 100mm rafter depth
-    - Or use a sliding bevel gauge / speed square set to 3.6°
-    - At 3.6° the cuts are almost perfectly square
-
-    ┌──────────┐         ┌──────────┐
-    │          │ ←6mm    │     6mm→ │
-    │  100mm   ╲         ╱   100mm  │
-    │          │         │          │
-    └──────────┘         └──────────┘
-     Plumb cut            Tail cut
-     (high end)           (low end)
+    Setting out ~11.1°:
+    - Slope is 300mm rise in 1525mm run (about 1 in 5)
+    - Plumb cuts: 20mm offset across the 100mm rafter depth
 ```
 
-#### Rafter Bearing Detail
+#### Rafter Bearing: Birdsmouth Plus Clip
+
+At ~11.1° an uncut rafter would sit on one edge of each plate. Cut a shallow birdsmouth so it
+bears on the full 75mm:
 
 ```
-    RAFTER BEARING - OPTION A: Rafter Clips (RECOMMENDED for DIY)
-
-              ┌──────────────────┐
-              │   47x100 rafter  │
-              │                  │
-    ══════════╧══════════════════╧══════════  ← 47x75 top plate
-                    ┌──┐
-                    │▓▓│ galvanised rafter clip
-                    │▓▓│ (Simpson LCE or similar)
-                    └──┘
-
-    Fix clip to top plate: 3x 30mm galv nails per side
-    Fix clip to rafter:    3x 30mm galv nails per side
-    One clip each side of rafter at each bearing point.
-    18 clips total (9 rafters x 2 bearing points).
-
-
-    RAFTER BEARING - OPTION B: Skew-nailed with housing notch
-
-              ┌──────────────────┐
-              │   47x100 rafter  │
-              │                  │
-              │     ┌────────────┘
-              │     │  ← 15-20mm deep notch (housing)
-    ══════════╧═════╧════════════════════════  ← 47x75 top plate
-                   ╱ ╲   skew-nail 2x 90mm
-                  ╱   ╲  ring-shank each side
-
-    The notch sits over the top plate to prevent lateral sliding.
-    At 3.6° pitch the sliding force is minimal, but the notch gives
-    a positive bearing. Skew-nail both sides for uplift resistance.
+        rafter  ___───▔▔▔
+        ___───▔▔▔
+        ▔▔▔▔▔▔▔▔▔▔▔│          ← level seat cut, 75mm long
+        ┌──────────┤ ~15mm    ← vertical heel cut, 15mm deep
+        │ 47x75    │
+        │ top plate│
+        └──────────┘
 ```
 
-### High-Wall Eaves Detail (Front)
+- **Seat**: 75mm, level when the rafter is in place
+- **Heel**: ~15mm at the downhill edge of the plate, leaving ~85mm of rafter depth
+- **Fixing**: one galvanised rafter clip per bearing (**18 total**), using 30mm galvanised
+  square-twist nails in every hole, plus one 100mm screw skewed through the opposite side
+- The clips resist wind uplift, so do not leave them out
+
+### Front Eaves Detail
 
 ```
-    HIGH-WALL EAVES DETAIL (cross-section, front of shed)
+    FRONT EAVES DETAIL (cross-section, front of shed)
 
                               ┌─ Roof covering overlaps fascia
                               │  by 25-50mm to form drip edge
@@ -440,10 +409,10 @@ Use **L-corner** construction at each corner:
     ▼
 ```
 
-### Low-Wall Eaves Detail (Boundary)
+### Rear Eaves Detail (Boundary)
 
 ```
-    LOW-WALL EAVES DETAIL (cross-section, boundary/rear side)
+    REAR EAVES DETAIL (cross-section, boundary/rear side)
 
                   ─ ─ ─ ─ ─ ─ ╲
     ══════════════════════════   ╲  ← 18mm OSB3
@@ -465,7 +434,7 @@ Use **L-corner** construction at each corner:
 
     GUTTER mounts to fascia board on this (low) side:
     ┌──────────────────────────────────────────────────────────┐
-    │  - Half-round 75mm gutter (adequate for 5.1m² roof)     │
+    │  - Half-round 75mm gutter (adequate for ~7m² roof)      │
     │  - Brackets at 600-900mm centres along fascia            │
     │  - Fall toward downpipe: 3mm per metre minimum           │
     │  - Downpipe at one or both gable ends                    │
@@ -484,117 +453,72 @@ at the outer edge. The roof deck spans over this.
 ```
     GABLE OVERHANG - LADDER FRAME (plan view, looking down)
 
-    ◄── 125mm ──►│
+    ◄── 125mm ──►│   = 47mm fly rafter + 78mm outrigger
                   │
     fly rafter    │  end rafter (R1 or R9)
     (47x100)      │  (47x100)
     │             │
-    │             │         ┐
-    ├──outrigger──┤         │
-    │   (47x100   │         │
-    │    blocks,  │         │  outriggers at
+    ├──outrigger──┤         ┐
+    │   (47x100   │         │  outriggers at
     ├──outrigger──┤         │  ~500mm centres
-    │    125mm    │         ├  (4-5 per side)
-    │    long)    │         │
-    ├──outrigger──┤         │  Fix to end rafter:
-    │             │         │  2x 90mm screws each
-    │             │         │
-    ├──outrigger──┤         │  Fix fly rafter to
-    │             │         │  outrigger ends:
-    │             │         │  2x 90mm screws each
+    │    blocks,  │         ├  (5 per side)
     ├──outrigger──┤         │
-    │             │         ┘
-    └─────────────┤
-    ▲             │
-    barge board   │
-    (22x150mm)    │
-    nails to      │
-    outer face    │
-    of fly rafter │
+    │    78mm     │         │  Fix with 2x 100mm screws
+    ├──outrigger──┤         │  through each rafter into
+    │    long)    │         │  the outrigger ends
+    ├──outrigger──┤         ┘
+    │             │
+    ▲
+    barge board (22x150mm) nails to outer face of fly rafter
 
 
     GABLE OVERHANG - SECTION (looking along rafter length)
 
-                    18mm OSB3 roof deck spans over
-                  ┌─────────────────────────────┐
-                  │                              │
-    ┌─────────────┤             ┌────────────────┤
-    │ fly rafter  │  outrigger  │  end rafter    │
-    │  47x100     │   47x100    │   47x100       │
-    └─────────────┤  (125mm)    └────────────────┤
-    │             │             │                 │
-    │ barge board │             │                 │
-    │ 22x150      │             │                 │
-    └─────────────┘             │                 │
-
-    ◄── 125mm ───►              │
-      overhang           gable wall below
+    ┌───────────────────────────────────────┐
+    │        18mm OSB3 roof deck            │
+    ├──────┬──────────────┬─────────────────┤
+    │ fly  │  outrigger   │  end rafter     │
+    │ 47mm │    78mm      │    47mm         │
+    └──────┴──────────────┼─────────────────┤
+    ◄────── 125mm ───────►│ gable wall below│
 ```
 
 ### Fascia and Barge Boards
 
-```
-    FASCIA & BARGE LAYOUT (3D view, front-left corner)
-
-                            barge board L
-                           ╱ (22x150mm, ~2003mm long)
-                          ╱
-                  ┌──────╱────────────────────────────────────────┐
-                 ╱│     ╱                                         │
-                ╱ │    ╱   R O O F   D E C K                     │
-              ╱   │   ╱     (18mm OSB3)                          │
-    FASCIA  ╱     │  ╱                                           │ FASCIA
-    (high) ╱      │ ╱                                            │ (low)
-    22x150 ╱      │╱                                             │ 22x150
-    ~3450mm       │                                              │ ~3450mm
-    long          │                                              │ long
-                  │                                              │
-                  └──────────────────────────────────────────────┘
-                            barge board R
-```
-
-- **Fascia boards** (high and low eaves): 22x150mm sawn treated
-  - Length: ~3450mm each (3200mm wall + 2x 125mm gable overhangs)
-  - Cut from: 3.6m stock (150mm offcut each)
+- **Fascia boards** (front and rear eaves): 22x150mm sawn treated
+  - Length: ~3450mm each (3200mm wall + 2x 125mm gable overhangs), cut from 3.6m stock
   - Fixed to rafter ends: 2x 50mm galv nails per rafter position
-  - Low fascia carries the gutter brackets
-  - High fascia is the "drip edge" where roof covering wraps over
+  - Top edge level with the top of the roof deck
+  - Rear fascia carries the gutter brackets
 - **Barge boards** (gable ends): 22x150mm sawn treated
-  - Length: ~2003mm each (along slope from high fascia to low fascia)
-  - Cut from: 2.4m stock (~397mm offcut each)
+  - Length: ~2085mm each (rafter length + both fascia thicknesses, covering the fascia ends)
+  - Cut from 2.4m stock
   - Fixed to outer face of fly rafters: 50mm galv nails at 300mm centres
-  - 2 boards total (one per gable end)
 
 ### Roof Deck
 
 ```
-    ROOF DECK LAYOUT (18mm OSB3, 2440x1220mm sheets)
-    View from above, 3 sheets needed
+    ROOF DECK LAYOUT (18mm OSB3, long edges across the rafters, 4 sheets)
 
-    HIGH (front) ──────────────────────────────────── LOW (boundary)
-
-    ◄──────────────────── 3450mm ─────────────────────────────►
-
-    ┌──────────────┬──────────────┬───────────────────┐ ─┐
-    │              │              │                    │  │
-    │   Sheet 1    │   Sheet 2    │    Sheet 3         │  │ ~2003mm
-    │  2003x1220   │  2003x1220   │   2003x1010       │  │ (on slope)
-    │              │              │   (ripped to fit)  │  │
-    │              │              │                    │  │
-    └──────────────┴──────────────┴───────────────────┘ ─┘
-
-    ◄── 1220mm ───►◄── 1220mm ───►◄── 1010mm ────►
-
-    Sheets run with long edge along slope (high to low eaves).
-    Cut from 2440mm to ~2003mm (save ~437mm offcuts).
-    Sheet 3: rip from 1220mm to ~1010mm width.
-    Stagger sheet joints by half a rafter bay where possible.
-    Fix: 40-50mm ring-shank nails, 150mm on edges, 300mm in field.
-    Leave 2-3mm expansion gap between all sheets.
-
-    *** CRITICAL: Cover with roofing material SAME DAY ***
-    *** OSB3 swells rapidly if exposed to rain.         ***
+    ◄──────────────────── 3450mm ─────────────────────►
+    ┌────────────────────────────────┬──────────────────┐ ─┐ HIGH (front)
+    │  A: 2125 x 1220                │ B: 1325 x 1220   │  │
+    │                                │                  │  │ ~2038mm
+    ├───────────────────┬────────────┴──────────────────┤  │ on slope
+    │  C: 1325 x ~815   │ D: 2125 x ~815                │  │
+    └───────────────────┴───────────────────────────────┘ ─┘ LOW (rear)
+                        ▲            ▲
+                   joint over R4   joint over R6
 ```
+
+- **Orientation**: Long edges run **across** the rafters, the strong direction for OSB
+- **End joints**: Over R4 (1200mm) and R6 (2000mm), staggered between rows
+- **Row joint**: Support with 8 noggins (47x100mm, ~353mm) between rafters, 1220mm down the
+  slope from the front edge
+- **Sheets needed**: 4 (each piece needs its own sheet)
+- **Fixing**: 50mm screws, 150mm on edges, 300mm in field
+- Leave 2-3mm expansion gap between all sheets
+- **CRITICAL**: Cover with roofing material the SAME DAY. OSB3 swells if exposed to rain
 
 ### Roof Build-Up (Layers)
 
@@ -611,7 +535,7 @@ at the outer edge. The roof deck spans over this.
     │  47x75mm wall top plate                  │  47mm
     └──────────────────────────────────────────┘
 
-    Total roof build-up above top plate: ~120mm
+    Total roof build-up above rafter underside: ~122mm vertically
 
     No breather membrane needed under EPDM.
 ```
@@ -620,9 +544,10 @@ at the outer edge. The roof deck spans over this.
 
 - **Type**: Single-ply EPDM (ethylene propylene diene monomer) rubber
 - **Lifespan**: 30-50 years
-- **Min pitch**: 1° (our 3.6° is well above)
+- **Min pitch**: 1° (our ~11.1° is well above)
 - **DIY ease**: Easy - single sheet, no joints
-- **Cost**: ~£137 for ClassicBond kit (not on materialsmarket.com)
+- **Size**: 2.4m x 3.8m minimum. A 3m x 3.05m kit is too short for this roof
+- **Cost**: ~£160 estimate (not on materialsmarket.com); get a quote for the correct size
 
 ### EPDM Installation Detail
 
@@ -633,7 +558,7 @@ at the outer edge. The roof deck spans over this.
     │                                              │
     │   EPDM membrane (single sheet)               │
     │   Order size: roof deck + 150mm all round    │
-    │   for edge wrapping (~2300mm x 3750mm)       │
+    │   for edge wrapping (2.4m x 3.8m minimum)    │
     │                                              │
     │   ┌──────────────────────────────────────┐   │
     │   │         18mm OSB3 deck               │   │
@@ -654,7 +579,7 @@ at the outer edge. The roof deck spans over this.
 
     No joints or overlaps needed at this roof size.
     Single-piece EPDM gives the best waterproofing.
-    Typical EPDM kit for this size: ~£80-120 inc. adhesive + trims.
+    Budget ~£160 inc. adhesive + trims (estimate).
 ```
 
 ---
@@ -667,7 +592,7 @@ at the outer edge. The roof deck spans over this.
     Cross-section through wall:
 
     Shiplap cladding ─── │████│  25mm
-    Counter batten ───── │░░│    47mm cavity (ventilated)
+    Counter batten ───── │░░│    19mm cavity (ventilated)
     Breathable membrane ─ ││     ~0.5mm
     11mm OSB3 ─────────── │██│   11mm
     47x75mm stud frame ── │    │ 75mm
@@ -677,7 +602,7 @@ at the outer edge. The roof deck spans over this.
 1. **47x75mm stud frame** - structural
 2. **11mm OSB3 sheathing** - racking resistance + draught barrier
 3. **Breathable membrane** - wind/rain protection, allows vapour out
-4. **47x50mm counter battens** - creates ventilated cavity, cladding fixing
+4. **19x38mm counter battens** - creates ventilated cavity, cladding fixing
 5. **Shiplap cladding** - weather protection + appearance
 
 The ventilated cavity behind the cladding is key - moisture that gets past the cladding drains down and air circulation dries everything out. This significantly extends cladding lifespan.
@@ -694,10 +619,11 @@ The ventilated cavity behind the cladding is key - moisture that gets past the c
 
 - **Vertical battens** fixed through membrane into studs
 - Positioned at stud locations (400mm centres) - screw through into studs
-- Fix with 45mm screws into each stud
+- Fix with **70mm exterior screws**: 19mm batten + 11mm OSB leaves ~40mm in the stud
 - Creates ~19mm ventilated drainage cavity (sufficient for airflow and drainage)
-- **Count**: 20 battens (cut from 10 x 4.8m lengths - each gives 2 battens)
-- Open at top and bottom to allow air flow through cavity
+- **Count**: 27 battens (8 front, 9 rear, 5 per gable), cut from 14 x 4.8m lengths, plus
+  offcuts above the door
+- Open at top and bottom to allow air flow; fit insect mesh at the bottom
 
 ### Cladding: 25x150mm Treated Shiplap
 
@@ -706,22 +632,23 @@ The ventilated cavity behind the cladding is key - moisture that gets past the c
 - **Finished coverage**: ~144mm per board (25x150mm)
 - **Price**: £3.26/m from materialsmarket.com
 
+### Extent
+
+Cladding runs from the **bottom of the floor frame** (150mm above ground) to the roof. Do not
+take it lower: that would block underfloor airflow and put the boards in the splash zone.
+
 ### Wall Areas
 
-| Wall | Width | Height (avg) | Area | Less Openings | Net Area |
-|------|-------|-------------|------|---------------|----------|
-| High wall (front) | 3200mm | 2146mm | 6.87m² | Door ~1.5m² | **5.37m²** |
-| Low wall (rear) | 3200mm | 2046mm | 6.55m² | None | **6.55m²** |
-| Gable end L | 1600mm | 2096mm avg | 3.35m² | None | **3.35m²** |
-| Gable end R | 1600mm | 2096mm avg | 3.35m² | None | **3.35m²** |
-| **Total** | | | | | **18.62m²** |
-
-Add 10% for waste and cutting: **~20.5m²**
+| Wall | Width over cladding | Height | Net Area |
+|------|---------------------|--------|----------|
+| Front | 3310mm | 2398mm | 6.38m² (less 1.55m² door) |
+| Rear | 3310mm | 2098mm | 6.94m² |
+| Gables (two) | 1710mm | 2248mm avg | 7.69m² |
+| **Total** | | | **~21.0m²** |
 
 ### Board Quantities (25x150mm / 144mm coverage)
 
-- Linear metres needed: 20.5m² ÷ 0.144m = **~142 linear metres**
-- At materialsmarket.com: 25x150mm treated shiplap @ £3.26/m
+- With 10% waste: ~23.1m² ÷ 0.144m = **~161 linear metres** @ £3.26/m
 - Sold per metre in random lengths, or fixed-length boards in 2.4m or 3.6m
 
 ### Cladding Fixing
@@ -760,13 +687,13 @@ Add 10% for waste and cutting: **~20.5m²**
 ## 6. Ventilation & Moisture Management
 
 ### Underfloor
-- **100mm clearance** between ground and floor frame (constrained by 2500mm height limit)
+- **150mm clearance** between ground and floor frame
 - Foundation blocks/screws elevate the base frame
-- Open sides allow air circulation (no solid skirting)
-- DPM under gravel prevents ground moisture rising
+- Cladding stops at the bottom of the frame, so all sides stay open (no solid skirting)
+- Permeable fabric and gravel below, with no polythene sheet to hold water
 
 ### Eaves Ventilation
-- **Eaves vent comb** along high eaves (full 3200mm length): ~£8-12
+- **Eaves vent comb** along front eaves (full 3200mm length)
 - Allows hot/humid air to escape from under roof
 
 ### Wall Ventilation
@@ -777,7 +704,7 @@ Add 10% for waste and cutting: **~20.5m²**
 ### Anti-Condensation
 - **Breathable membrane + ventilated cavity** on walls (standard in this build)
 - No breather membrane needed under EPDM roof
-- Leave cladding 25mm above ground/DPM level (prevents wicking)
+- Keep cladding ~150mm above ground (bottom of the floor frame)
 - Treat ALL cut timber ends with end-grain preservative
 - Stain/paint cladding within 6 months of installation
 

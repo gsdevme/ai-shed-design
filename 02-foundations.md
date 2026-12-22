@@ -7,25 +7,23 @@ The base frame is 47x100mm (4x2) treated C24 timber.
 
 ## Support Point Layout
 
-All options use **9 support points** in a 3x3 grid:
+Deck blocks and the other options use **10 support points** in two rows of five, directly
+under the long sides of the frame:
 
 ```
-    ◄──────── 3200mm ────────►
+    ◄───────────────── 3200mm ─────────────────►
 
-    ●──────────●──────────●    ▲
-    │          │          │    │
-    │  800mm   │  800mm   │  1600mm
-    │          │          │    │
-    ●──────────●──────────●    │
-    │          │          │    │
-    │          │          │    │
-    │          │          │    │
-    ●──────────●──────────●    ▼
+    ●─────────●─────────●─────────●─────────●   ▲
+    │         │         │         │         │   │
+    │         joists span between the rows  │   1600mm
+    │         │         │         │         │   │
+    ●─────────●─────────●─────────●─────────●   ▼
 
-    ◄─ 1600mm ─►
-
-    Spacing: 1600mm along length, 800mm across width
+    ◄─ 800mm ─►
 ```
+
+The long sides carry the joists, walls and roof, so they are supported every 800mm. The
+47x100mm joists span the 1506mm between rows, so no middle row is needed.
 
 ---
 
@@ -35,24 +33,28 @@ Pre-cast concrete blocks with recesses to accept timber joists.
 
 ### Specification
 - **Type**: Standard decking blocks, ~290x290x160mm
-- **Quantity**: 9 blocks in 3x3 grid
+- **Quantity**: 10 blocks in two rows of five
 - **Ground prep**: 100-150mm excavation per block, filled with compacted gravel
 - **Levelling**: Adjust gravel depth + plastic/slate shims for fine tuning
-- **Foundation clearance**: 100mm from ground to underside of floor joists
-  (blocks recessed ~60mm into gravel bed to achieve this)
+- **Ground clearance**: **150mm** from surrounding ground to the underside of the frame
+- **Hold-down**: 6 ground anchors with galvanised straps to the frame
 
-> **HEIGHT COMPLIANCE NOTE**: The 100mm foundation clearance is the maximum
-> permissible for this design to stay within the 2500mm Scottish PD height limit.
-> See [01-planning-regulations.md](01-planning-regulations.md) for the full
-> height build-up calculation. Do NOT raise the blocks above this level.
+> **HEIGHT**: Set each block so the surface the frame sits on is 150mm above the lowest
+> surrounding ground. Block recess depths vary, so measure to the seat, not the block top.
+> See [01-planning-regulations.md](01-planning-regulations.md) for the height calculation.
+
+> **HOLD-DOWN**: Deck blocks only rest on the ground and give no uplift resistance. The
+> anchors are **not optional**: the shed is light, has roof overhangs and may be exposed to
+> wind. Follow the anchor manufacturer's rating for your soil.
 
 ### Costs
 | Item | Qty | Unit Cost | Total |
 |------|-----|-----------|-------|
-| Heavy-duty deck blocks | 9 | £12-16 | £108-£144 |
-| MOT Type 1 / 20mm gravel (~0.5 tonne) | 1 | £40-60 | £40-£60 |
-| Landscape fabric (2m x 5m) | 1 | £15-20 | £15-£20 |
-| **Total** | | | **£163-£224** |
+| Heavy-duty deck blocks | 10 | £12-16 | £120-£160 |
+| MOT Type 1 / 20mm gravel (~1 tonne) | 1 | £60-90 | £60-£90 |
+| Landscape fabric (2m x 10m) | 1 | £20-25 | £20-£25 |
+| Ground anchors + straps | 6 | ~£8-12 | £48-£72 |
+| **Total** | | | **£248-£347** |
 
 ### Pros
 - Well-proven UK solution, used for decades
@@ -69,13 +71,14 @@ Pre-cast concrete blocks with recesses to accept timber joists.
 - Can settle in very soft peaty soil
 
 ### Installation (Half Day)
-1. Mark 9 block positions using string lines
+1. Mark 10 block positions using string lines
 2. Excavate 300x300x150mm holes at each position
 3. Line each hole with landscape fabric
 4. Fill with 100-120mm compacted gravel
-5. Level gravel beds across entire grid (spirit level + straight edge)
-6. Place blocks on levelled gravel
+5. Level gravel beds across both rows (spirit level + straight edge)
+6. Place blocks on levelled gravel, bedding them to give 150mm clearance
 7. Final levelling check - shim with slate/plastic as needed
+8. Install 6 ground anchors: one near each corner and one mid-way along each long side
 
 ---
 
@@ -85,15 +88,16 @@ Galvanised steel helical screws driven into the ground.
 
 ### Specification
 - **Type**: 550mm length, 70-76mm diameter
-- **Quantity**: 6-9 screws
+- **Quantity**: 10 screws
+- **Hold-down**: The screws resist uplift, so separate anchors are not needed
 - **Installation**: Impact driver or specialist tool (hire ~£50-100/day)
 
 ### Costs
 | Item | Qty | Unit Cost | Total |
 |------|-----|-----------|-------|
-| Ground screws (550mm) | 9 | £25-45 | £225-£405 |
+| Ground screws (550mm) | 10 | £25-45 | £250-£450 |
 | Installation tool hire | 1 day | £50-100 | £50-£100 |
-| **Total** | | | **£275-£505** |
+| **Total** | | | **£300-£550** |
 
 ### Pros
 - Excellent drainage - fully elevates timber
@@ -118,16 +122,16 @@ Galvanised steel sockets with pointed spikes hammered into the ground.
 
 ### Specification
 - **Type**: 100x100mm spike supports, 600-750mm length
-- **Quantity**: 6-9 spikes
+- **Quantity**: 10 spikes
 - **Note**: Standard spikes are 100x100mm square - requires 100x100mm posts or
   adapter brackets to mate with 47x100mm joists
 
 ### Costs
 | Item | Qty | Unit Cost | Total |
 |------|-----|-----------|-------|
-| 100x100mm post spikes | 9 | £8-15 | £72-£135 |
-| Adapter brackets (if needed) | 9 | £3-5 | £27-£45 |
-| **Total** | | | **£72-£180** |
+| 100x100mm post spikes | 10 | £8-15 | £80-£150 |
+| Adapter brackets (if needed) | 10 | £3-5 | £30-£50 |
+| **Total** | | | **£80-£200** |
 
 ### Pros
 - Cheapest option
@@ -151,15 +155,15 @@ Height-adjustable plastic or metal supports sitting on paving slabs.
 ### Specification
 - **Type**: Adjustable base pads (e.g. Tuin 30-60mm or 60-140mm range)
 - **Base**: 600x600mm paving slabs underneath
-- **Quantity**: 9 supports + 9 slabs
+- **Quantity**: 10 supports + 10 slabs
 
 ### Costs
 | Item | Qty | Unit Cost | Total |
 |------|-----|-----------|-------|
-| Adjustable pads | 9 | £8-15 | £72-£135 |
-| 600x600mm paving slabs | 9 | £3-5 | £27-£45 |
+| Adjustable pads | 10 | £8-15 | £80-£150 |
+| 600x600mm paving slabs | 10 | £3-5 | £30-£50 |
 | Gravel for levelling | 0.3t | £30-40 | £30-£40 |
-| **Total** | | | **£129-£220** |
+| **Total** | | | **£140-£240** |
 
 ### Pros
 - Excellent adjustability (spanner to fine-tune level)
@@ -175,9 +179,11 @@ Height-adjustable plastic or metal supports sitting on paving slabs.
 
 ## Comparison Summary
 
+Spikes and adjustable pads exclude general ground preparation; pads also need anchors.
+
 | Factor | Deck Blocks | Ground Screws | Post Spikes | Adjustable Pads |
 |--------|-------------|---------------|-------------|-----------------|
-| **Cost** | £163-£224 | £275-£505 | £72-£180 | £129-£220 |
+| **Cost** | £248-£347 | £300-£550 | £80-£200 | £140-£240 |
 | **DIY ease** | Easy | Moderate | Easy | Easy |
 | **Adjustability** | Good | Excellent | Poor | Excellent |
 | **Durability** | 50+ years | 50+ years | 20-30 years | 15-25 years |
@@ -191,7 +197,7 @@ Height-adjustable plastic or metal supports sitting on paving slabs.
 
 For this project, **concrete deck blocks** offer the best balance of:
 - Proven reliability in Scottish conditions
-- Reasonable cost (~£200)
+- Reasonable cost (~£300 including gravel and anchors)
 - No specialist tools
 - Straightforward DIY installation
 - Excellent lifespan
@@ -199,11 +205,9 @@ For this project, **concrete deck blocks** offer the best balance of:
 If budget allows and ground is not rocky, **ground screws** are the premium alternative
 with superior adjustability and drainage.
 
-> **IMPORTANT**: Whichever foundation is chosen, the clearance from ground level to
-> the underside of the floor joists must be **exactly 100mm** (±10mm). This is
-> constrained by the 2500mm overall height limit — see
-> [01-planning-regulations.md](01-planning-regulations.md). For deck blocks,
-> recess them ~60mm into the compacted gravel bed to achieve this.
+> **IMPORTANT**: Whichever foundation is chosen, the clearance from ground level to the
+> underside of the frame is **150mm**. Aim for ±10mm. The design has ~66mm of margin
+> against the 2500mm limit, which must also cover ground slope and roof edge trims.
 
 ---
 
@@ -212,12 +216,10 @@ with superior adjustability and drainage.
 Regardless of foundation type, prepare the ground:
 
 1. **Clear vegetation** - remove turf, roots, and loose soil over full footprint + 300mm border
-2. **Lay weed membrane** - prevents regrowth underneath shed
+2. **Lay landscape fabric** - permeable, suppresses regrowth underneath the shed
 3. **Add 50-75mm compacted gravel** - improves drainage and provides level base
 4. **Slope gravel** - slight fall away from house/building to shed drains
-5. **Lay DPM** - 300mu (1200 gauge) polythene over gravel, extending 300mm beyond footprint
 
-### DPM from materialsmarket.com
-- 300mu (1200G) Black DPM, 4m x 25m roll: **£41.85 ex. VAT** (£50.22 inc. VAT)
-- Far more than needed (100m²) but smallest available roll
-- Alternative: 125mu (500G) at **£28.51 ex. VAT** if budget-constrained
+> **No polythene DPM**: A sheet extending beyond the shed catches roof and wall run-off and
+> holds it underneath. Permeable fabric, free-draining gravel and 150mm of open airflow
+> keep the frame dry instead.

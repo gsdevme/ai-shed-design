@@ -1,0 +1,52 @@
+# Single source of the shed's dimensions. All lengths are in millimetres.
+#
+# Only chosen values live here. Anything that follows from them (pitch, heights
+# above ground, stud lengths) is computed by scripts/check_design.py, which
+# also checks that the numbered documents quote the same figures. Drawings and
+# 3D models should read this file rather than repeat its numbers.
+
+[frame]
+length = 3200
+width = 1600
+spacing = 400            # joists, studs and rafters, centre to centre
+
+[site]
+rear_boundary = 600      # rear boundary to the outer face of the rear wall frame
+ground_clearance = 150   # ground to the underside of the floor frame
+
+# Timber sections, as finished sizes.
+[timber]
+thickness = 47           # every structural section
+floor_depth = 100        # perimeter and joists
+wall_depth = 75          # studs and plates
+rafter_depth = 100
+
+[sheet]
+floor_deck = 18
+roof_deck = 18
+epdm = 2
+
+# Floor deck to the top of the top plate.
+[walls]
+front_height = 2280
+rear_height = 1980
+gable_stud_centres = [98, 400, 800, 1200, 1502]  # from the outer face of the rear wall
+
+[roof]
+front_overhang = 250
+rear_overhang = 150
+gable_overhang = 125
+
+[door]
+leaf_width = 762
+leaf_height = 1981
+opening_width = 780
+trimmer_length = 1945
+
+# Scottish permitted development, Class 3A. See 01-planning-regulations.md;
+# change these only when the rules change, never to make a design pass.
+[limits]
+boundary_zone = 1000     # the height limit below applies within this distance
+boundary_height = 2500
+eaves_height = 3000
+overall_height = 4000

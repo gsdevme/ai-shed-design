@@ -53,7 +53,7 @@ Wall heights are measured from the floor deck to the top of the top plate:
 |----------|--------------------|-------|--------|
 | Rear overhang tip | ~2326mm | 2500mm | ~174mm |
 | Point 1m from rear boundary | **~2434mm** | **2500mm** | **~66mm** |
-| Front overhang tip (highest point) | **~2720mm** | 4000mm | ~1280mm |
+| Front overhang tip (highest point) | **~2719mm** | 4000mm | ~1281mm |
 
 See [01-planning-regulations.md](01-planning-regulations.md) for the calculation.
 
@@ -83,3 +83,6 @@ equivalents noted in parentheses where helpful. Conversions used:
 - 1 inch = 25.4mm
 - 1 foot = 304.8mm
 - Timber sizes are given as finished/actual dimensions (e.g. 47x100mm, not nominal 4x2)
+
+The chosen dimensions are kept in [design/parameters.toml](design/parameters.toml), and
+`scripts/check_design.py` checks that these documents agree with it.
